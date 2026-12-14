@@ -1,0 +1,874 @@
+{
+ "version-facts-click-7-1-2": [
+  {
+   "n": 1,
+   "kind": "signature",
+   "package": "click",
+   "version": "7.1.2",
+   "question": "Does `Parameter.__init__` in `click/core.py` explicitly declare a parameter named `autocompletion`? Do not count `**kwargs`.",
+   "expected": true,
+   "path": "click/core.py",
+   "line": 1468,
+   "changes": true,
+   "older": true
+  },
+  {
+   "n": 2,
+   "kind": "signature",
+   "package": "click",
+   "version": "7.1.2",
+   "question": "Does `Parameter.__init__` in `click/core.py` explicitly declare a parameter named `shell_complete`? Do not count `**kwargs`.",
+   "expected": false,
+   "path": "click/core.py",
+   "line": 1468,
+   "changes": true,
+   "older": true
+  },
+  {
+   "n": 3,
+   "kind": "exists",
+   "package": "click",
+   "version": "7.1.2",
+   "question": "Does `click.Parameter.shell_complete` exist? That is, does importing the module part and then reading the remaining names as attributes succeed?",
+   "expected": false,
+   "path": null,
+   "line": null,
+   "changes": true,
+   "older": true
+  },
+  {
+   "n": 4,
+   "kind": "exists",
+   "package": "click",
+   "version": "7.1.2",
+   "question": "Does `click.echo` exist? That is, does importing the module part and then reading the remaining names as attributes succeed?",
+   "expected": true,
+   "path": "click/utils.py",
+   "line": 179,
+   "changes": false,
+   "older": true
+  },
+  {
+   "n": 5,
+   "kind": "exists",
+   "package": "click",
+   "version": "7.1.2",
+   "question": "Does `click.get_terminal_size` exist? That is, does importing the module part and then reading the remaining names as attributes succeed?",
+   "expected": true,
+   "path": "click/termui.py",
+   "line": 218,
+   "changes": true,
+   "older": true
+  }
+ ],
+ "version-facts-click-8-1-7": [
+  {
+   "n": 1,
+   "kind": "signature",
+   "package": "click",
+   "version": "8.1.7",
+   "question": "Does `Parameter.__init__` in `click/core.py` explicitly declare a parameter named `autocompletion`? Do not count `**kwargs`.",
+   "expected": false,
+   "path": "click/core.py",
+   "line": 2088,
+   "changes": true,
+   "older": false
+  },
+  {
+   "n": 2,
+   "kind": "signature",
+   "package": "click",
+   "version": "8.1.7",
+   "question": "Does `Parameter.__init__` in `click/core.py` explicitly declare a parameter named `shell_complete`? Do not count `**kwargs`.",
+   "expected": true,
+   "path": "click/core.py",
+   "line": 2088,
+   "changes": true,
+   "older": false
+  },
+  {
+   "n": 3,
+   "kind": "exists",
+   "package": "click",
+   "version": "8.1.7",
+   "question": "Does `click.Parameter.shell_complete` exist? That is, does importing the module part and then reading the remaining names as attributes succeed?",
+   "expected": true,
+   "path": "click/core.py",
+   "line": 2425,
+   "changes": true,
+   "older": false
+  },
+  {
+   "n": 4,
+   "kind": "exists",
+   "package": "click",
+   "version": "8.1.7",
+   "question": "Does `click.echo` exist? That is, does importing the module part and then reading the remaining names as attributes succeed?",
+   "expected": true,
+   "path": "click/utils.py",
+   "line": 219,
+   "changes": false,
+   "older": false
+  },
+  {
+   "n": 5,
+   "kind": "exists",
+   "package": "click",
+   "version": "8.1.7",
+   "question": "Does `click.get_terminal_size` exist? That is, does importing the module part and then reading the remaining names as attributes succeed?",
+   "expected": false,
+   "path": null,
+   "line": null,
+   "changes": true,
+   "older": false
+  }
+ ],
+ "version-facts-fastapi-0-115-0": [
+  {
+   "n": 1,
+   "kind": "signature",
+   "package": "fastapi",
+   "version": "0.115.0",
+   "question": "Does `Query.__init__` in `fastapi/params.py` explicitly declare a parameter named `pattern`? Do not count `**kwargs`.",
+   "expected": true,
+   "path": "fastapi/params.py",
+   "line": 224,
+   "changes": true,
+   "older": false
+  },
+  {
+   "n": 2,
+   "kind": "signature",
+   "package": "fastapi",
+   "version": "0.115.0",
+   "question": "Does `Query.__init__` in `fastapi/params.py` explicitly declare a parameter named `strict`? Do not count `**kwargs`.",
+   "expected": true,
+   "path": "fastapi/params.py",
+   "line": 224,
+   "changes": true,
+   "older": false
+  },
+  {
+   "n": 3,
+   "kind": "exists",
+   "package": "fastapi",
+   "version": "0.115.0",
+   "question": "Does `fastapi.FastAPI.on_event` exist? That is, does importing the module part and then reading the remaining names as attributes succeed?",
+   "expected": true,
+   "path": "fastapi/applications.py",
+   "line": 4476,
+   "changes": false,
+   "older": false
+  },
+  {
+   "n": 4,
+   "kind": "exists",
+   "package": "fastapi",
+   "version": "0.115.0",
+   "question": "Does `fastapi.encoders.jsonable_encoder` exist? That is, does importing the module part and then reading the remaining names as attributes succeed?",
+   "expected": true,
+   "path": "fastapi/encoders.py",
+   "line": 102,
+   "changes": false,
+   "older": false
+  }
+ ],
+ "version-facts-fastapi-0-95-2": [
+  {
+   "n": 1,
+   "kind": "signature",
+   "package": "fastapi",
+   "version": "0.95.2",
+   "question": "Does `Query.__init__` in `fastapi/params.py` explicitly declare a parameter named `pattern`? Do not count `**kwargs`.",
+   "expected": false,
+   "path": "fastapi/params.py",
+   "line": 108,
+   "changes": true,
+   "older": true
+  },
+  {
+   "n": 2,
+   "kind": "signature",
+   "package": "fastapi",
+   "version": "0.95.2",
+   "question": "Does `Query.__init__` in `fastapi/params.py` explicitly declare a parameter named `strict`? Do not count `**kwargs`.",
+   "expected": false,
+   "path": "fastapi/params.py",
+   "line": 108,
+   "changes": true,
+   "older": true
+  },
+  {
+   "n": 3,
+   "kind": "exists",
+   "package": "fastapi",
+   "version": "0.95.2",
+   "question": "Does `fastapi.FastAPI.on_event` exist? That is, does importing the module part and then reading the remaining names as attributes succeed?",
+   "expected": true,
+   "path": "fastapi/applications.py",
+   "line": 889,
+   "changes": false,
+   "older": true
+  },
+  {
+   "n": 4,
+   "kind": "exists",
+   "package": "fastapi",
+   "version": "0.95.2",
+   "question": "Does `fastapi.encoders.jsonable_encoder` exist? That is, does importing the module part and then reading the remaining names as attributes succeed?",
+   "expected": true,
+   "path": "fastapi/encoders.py",
+   "line": 29,
+   "changes": false,
+   "older": true
+  }
+ ],
+ "version-facts-flask-2-1-3": [
+  {
+   "n": 1,
+   "kind": "signature",
+   "package": "flask",
+   "version": "2.1.3",
+   "question": "Does `send_file` in `flask/helpers.py` explicitly declare a parameter named `attachment_filename`? Do not count `**kwargs`.",
+   "expected": true,
+   "path": "flask/helpers.py",
+   "line": 494,
+   "changes": true,
+   "older": true
+  },
+  {
+   "n": 2,
+   "kind": "signature",
+   "package": "flask",
+   "version": "2.1.3",
+   "question": "Does `send_file` in `flask/helpers.py` explicitly declare a parameter named `cache_timeout`? Do not count `**kwargs`.",
+   "expected": true,
+   "path": "flask/helpers.py",
+   "line": 494,
+   "changes": true,
+   "older": true
+  },
+  {
+   "n": 3,
+   "kind": "exists",
+   "package": "flask",
+   "version": "2.1.3",
+   "question": "Does `flask.Markup` exist? That is, does importing the module part and then reading the remaining names as attributes succeed?",
+   "expected": true,
+   "path": "markupsafe/__init__.py",
+   "line": 84,
+   "changes": true,
+   "older": true
+  },
+  {
+   "n": 4,
+   "kind": "exists",
+   "package": "flask",
+   "version": "2.1.3",
+   "question": "Does `flask.helpers.send_from_directory` exist? That is, does importing the module part and then reading the remaining names as attributes succeed?",
+   "expected": true,
+   "path": "flask/helpers.py",
+   "line": 628,
+   "changes": false,
+   "older": true
+  },
+  {
+   "n": 5,
+   "kind": "exists",
+   "package": "flask",
+   "version": "2.1.3",
+   "question": "Does `flask.json.JSONEncoder` exist? That is, does importing the module part and then reading the remaining names as attributes succeed?",
+   "expected": true,
+   "path": "flask/json/__init__.py",
+   "line": 19,
+   "changes": true,
+   "older": true
+  }
+ ],
+ "version-facts-flask-3-0-3": [
+  {
+   "n": 1,
+   "kind": "signature",
+   "package": "flask",
+   "version": "3.0.3",
+   "question": "Does `send_file` in `flask/helpers.py` explicitly declare a parameter named `attachment_filename`? Do not count `**kwargs`.",
+   "expected": false,
+   "path": "flask/helpers.py",
+   "line": 388,
+   "changes": true,
+   "older": false
+  },
+  {
+   "n": 2,
+   "kind": "signature",
+   "package": "flask",
+   "version": "3.0.3",
+   "question": "Does `send_file` in `flask/helpers.py` explicitly declare a parameter named `cache_timeout`? Do not count `**kwargs`.",
+   "expected": false,
+   "path": "flask/helpers.py",
+   "line": 388,
+   "changes": true,
+   "older": false
+  },
+  {
+   "n": 3,
+   "kind": "exists",
+   "package": "flask",
+   "version": "3.0.3",
+   "question": "Does `flask.Markup` exist? That is, does importing the module part and then reading the remaining names as attributes succeed?",
+   "expected": false,
+   "path": null,
+   "line": null,
+   "changes": true,
+   "older": false
+  },
+  {
+   "n": 4,
+   "kind": "exists",
+   "package": "flask",
+   "version": "3.0.3",
+   "question": "Does `flask.helpers.send_from_directory` exist? That is, does importing the module part and then reading the remaining names as attributes succeed?",
+   "expected": true,
+   "path": "flask/helpers.py",
+   "line": 514,
+   "changes": false,
+   "older": false
+  },
+  {
+   "n": 5,
+   "kind": "exists",
+   "package": "flask",
+   "version": "3.0.3",
+   "question": "Does `flask.json.JSONEncoder` exist? That is, does importing the module part and then reading the remaining names as attributes succeed?",
+   "expected": false,
+   "path": null,
+   "line": null,
+   "changes": true,
+   "older": false
+  }
+ ],
+ "version-facts-httpx-0-27-2": [
+  {
+   "n": 1,
+   "kind": "signature",
+   "package": "httpx",
+   "version": "0.27.2",
+   "question": "Does `Client.__init__` in `httpx/_client.py` explicitly declare a parameter named `app`? Do not count `**kwargs`.",
+   "expected": true,
+   "path": "httpx/_client.py",
+   "line": 628,
+   "changes": true,
+   "older": true
+  },
+  {
+   "n": 2,
+   "kind": "signature",
+   "package": "httpx",
+   "version": "0.27.2",
+   "question": "Does `Client.__init__` in `httpx/_client.py` explicitly declare a parameter named `proxies`? Do not count `**kwargs`.",
+   "expected": true,
+   "path": "httpx/_client.py",
+   "line": 628,
+   "changes": true,
+   "older": true
+  },
+  {
+   "n": 3,
+   "kind": "exists",
+   "package": "httpx",
+   "version": "0.27.2",
+   "question": "Does `httpx.Client.stream` exist? That is, does importing the module part and then reading the remaining names as attributes succeed?",
+   "expected": true,
+   "path": "httpx/_client.py",
+   "line": 840,
+   "changes": false,
+   "older": true
+  }
+ ],
+ "version-facts-httpx-0-28-1": [
+  {
+   "n": 1,
+   "kind": "signature",
+   "package": "httpx",
+   "version": "0.28.1",
+   "question": "Does `Client.__init__` in `httpx/_client.py` explicitly declare a parameter named `app`? Do not count `**kwargs`.",
+   "expected": false,
+   "path": "httpx/_client.py",
+   "line": 639,
+   "changes": true,
+   "older": false
+  },
+  {
+   "n": 2,
+   "kind": "signature",
+   "package": "httpx",
+   "version": "0.28.1",
+   "question": "Does `Client.__init__` in `httpx/_client.py` explicitly declare a parameter named `proxies`? Do not count `**kwargs`.",
+   "expected": false,
+   "path": "httpx/_client.py",
+   "line": 639,
+   "changes": true,
+   "older": false
+  },
+  {
+   "n": 3,
+   "kind": "exists",
+   "package": "httpx",
+   "version": "0.28.1",
+   "question": "Does `httpx.Client.stream` exist? That is, does importing the module part and then reading the remaining names as attributes succeed?",
+   "expected": true,
+   "path": "httpx/_client.py",
+   "line": 828,
+   "changes": false,
+   "older": false
+  }
+ ],
+ "version-facts-pydantic-1-10-13": [
+  {
+   "n": 1,
+   "kind": "signature",
+   "package": "pydantic",
+   "version": "1.10.13",
+   "question": "Does `Field` in `pydantic/fields.py` explicitly declare a parameter named `allow_mutation`? Do not count `**kwargs`.",
+   "expected": true,
+   "path": "pydantic/fields.py",
+   "line": 222,
+   "changes": true,
+   "older": true
+  },
+  {
+   "n": 2,
+   "kind": "signature",
+   "package": "pydantic",
+   "version": "1.10.13",
+   "question": "Does `Field` in `pydantic/fields.py` explicitly declare a parameter named `frozen`? Do not count `**kwargs`.",
+   "expected": false,
+   "path": "pydantic/fields.py",
+   "line": 222,
+   "changes": true,
+   "older": true
+  },
+  {
+   "n": 3,
+   "kind": "exists",
+   "package": "pydantic",
+   "version": "1.10.13",
+   "question": "Does `pydantic.BaseModel.model_dump` exist? That is, does importing the module part and then reading the remaining names as attributes succeed?",
+   "expected": false,
+   "path": null,
+   "line": null,
+   "changes": true,
+   "older": true
+  },
+  {
+   "n": 4,
+   "kind": "exists",
+   "package": "pydantic",
+   "version": "1.10.13",
+   "question": "Does `pydantic.field_validator` exist? That is, does importing the module part and then reading the remaining names as attributes succeed?",
+   "expected": false,
+   "path": null,
+   "line": null,
+   "changes": true,
+   "older": true
+  },
+  {
+   "n": 5,
+   "kind": "exists",
+   "package": "pydantic",
+   "version": "1.10.13",
+   "question": "Does `pydantic.validator` exist? That is, does importing the module part and then reading the remaining names as attributes succeed?",
+   "expected": true,
+   "path": "pydantic/class_validators.py",
+   "line": 52,
+   "changes": false,
+   "older": true
+  }
+ ],
+ "version-facts-pydantic-2-10-6": [
+  {
+   "n": 1,
+   "kind": "signature",
+   "package": "pydantic",
+   "version": "2.10.6",
+   "question": "Does `Field` in `pydantic/fields.py` explicitly declare a parameter named `allow_mutation`? Do not count `**kwargs`.",
+   "expected": false,
+   "path": "pydantic/fields.py",
+   "line": 900,
+   "changes": true,
+   "older": false
+  },
+  {
+   "n": 2,
+   "kind": "signature",
+   "package": "pydantic",
+   "version": "2.10.6",
+   "question": "Does `Field` in `pydantic/fields.py` explicitly declare a parameter named `frozen`? Do not count `**kwargs`.",
+   "expected": true,
+   "path": "pydantic/fields.py",
+   "line": 900,
+   "changes": true,
+   "older": false
+  },
+  {
+   "n": 3,
+   "kind": "exists",
+   "package": "pydantic",
+   "version": "2.10.6",
+   "question": "Does `pydantic.BaseModel.model_dump` exist? That is, does importing the module part and then reading the remaining names as attributes succeed?",
+   "expected": true,
+   "path": "pydantic/main.py",
+   "line": 388,
+   "changes": true,
+   "older": false
+  },
+  {
+   "n": 4,
+   "kind": "exists",
+   "package": "pydantic",
+   "version": "2.10.6",
+   "question": "Does `pydantic.field_validator` exist? That is, does importing the module part and then reading the remaining names as attributes succeed?",
+   "expected": true,
+   "path": "pydantic/functional_validators.py",
+   "line": 375,
+   "changes": true,
+   "older": false
+  },
+  {
+   "n": 5,
+   "kind": "exists",
+   "package": "pydantic",
+   "version": "2.10.6",
+   "question": "Does `pydantic.validator` exist? That is, does importing the module part and then reading the remaining names as attributes succeed?",
+   "expected": true,
+   "path": "pydantic/deprecated/class_validators.py",
+   "line": 82,
+   "changes": false,
+   "older": false
+  }
+ ],
+ "version-facts-starlette-0-26-1": [
+  {
+   "n": 1,
+   "kind": "signature",
+   "package": "starlette",
+   "version": "0.26.1",
+   "question": "Does `TestClient.__init__` in `starlette/testclient.py` explicitly declare a parameter named `follow_redirects`? Do not count `**kwargs`.",
+   "expected": false,
+   "path": "starlette/testclient.py",
+   "line": 367,
+   "changes": true,
+   "older": true
+  },
+  {
+   "n": 2,
+   "kind": "signature",
+   "package": "starlette",
+   "version": "0.26.1",
+   "question": "Does `TestClient.__init__` in `starlette/testclient.py` explicitly declare a parameter named `raise_server_exceptions`? Do not count `**kwargs`.",
+   "expected": true,
+   "path": "starlette/testclient.py",
+   "line": 367,
+   "changes": false,
+   "older": true
+  },
+  {
+   "n": 3,
+   "kind": "exists",
+   "package": "starlette",
+   "version": "0.26.1",
+   "question": "Does `starlette.applications.Starlette.route` exist? That is, does importing the module part and then reading the remaining names as attributes succeed?",
+   "expected": true,
+   "path": "starlette/applications.py",
+   "line": 186,
+   "changes": false,
+   "older": true
+  },
+  {
+   "n": 4,
+   "kind": "exists",
+   "package": "starlette",
+   "version": "0.26.1",
+   "question": "Does `starlette.middleware.wsgi.WSGIMiddleware` exist? That is, does importing the module part and then reading the remaining names as attributes succeed?",
+   "expected": true,
+   "path": "starlette/middleware/wsgi.py",
+   "line": 64,
+   "changes": false,
+   "older": true
+  }
+ ],
+ "version-facts-starlette-0-38-6": [
+  {
+   "n": 1,
+   "kind": "signature",
+   "package": "starlette",
+   "version": "0.38.6",
+   "question": "Does `TestClient.__init__` in `starlette/testclient.py` explicitly declare a parameter named `follow_redirects`? Do not count `**kwargs`.",
+   "expected": true,
+   "path": "starlette/testclient.py",
+   "line": 406,
+   "changes": true,
+   "older": false
+  },
+  {
+   "n": 2,
+   "kind": "signature",
+   "package": "starlette",
+   "version": "0.38.6",
+   "question": "Does `TestClient.__init__` in `starlette/testclient.py` explicitly declare a parameter named `raise_server_exceptions`? Do not count `**kwargs`.",
+   "expected": true,
+   "path": "starlette/testclient.py",
+   "line": 406,
+   "changes": false,
+   "older": false
+  },
+  {
+   "n": 3,
+   "kind": "exists",
+   "package": "starlette",
+   "version": "0.38.6",
+   "question": "Does `starlette.applications.Starlette.route` exist? That is, does importing the module part and then reading the remaining names as attributes succeed?",
+   "expected": true,
+   "path": "starlette/applications.py",
+   "line": 179,
+   "changes": false,
+   "older": false
+  },
+  {
+   "n": 4,
+   "kind": "exists",
+   "package": "starlette",
+   "version": "0.38.6",
+   "question": "Does `starlette.middleware.wsgi.WSGIMiddleware` exist? That is, does importing the module part and then reading the remaining names as attributes succeed?",
+   "expected": true,
+   "path": "starlette/middleware/wsgi.py",
+   "line": 73,
+   "changes": false,
+   "older": false
+  }
+ ],
+ "version-facts-urllib3-1-26-18": [
+  {
+   "n": 1,
+   "kind": "signature",
+   "package": "urllib3",
+   "version": "1.26.18",
+   "question": "Does `Retry.__init__` in `urllib3/util/retry.py` explicitly declare a parameter named `backoff_jitter`? Do not count `**kwargs`.",
+   "expected": false,
+   "path": "urllib3/util/retry.py",
+   "line": 243,
+   "changes": true,
+   "older": true
+  },
+  {
+   "n": 2,
+   "kind": "signature",
+   "package": "urllib3",
+   "version": "1.26.18",
+   "question": "Does `Retry.__init__` in `urllib3/util/retry.py` explicitly declare a parameter named `method_whitelist`? Do not count `**kwargs`.",
+   "expected": true,
+   "path": "urllib3/util/retry.py",
+   "line": 243,
+   "changes": true,
+   "older": true
+  },
+  {
+   "n": 3,
+   "kind": "exists",
+   "package": "urllib3",
+   "version": "1.26.18",
+   "question": "Does `urllib3.util.retry.Retry.DEFAULT_ALLOWED_METHODS` exist? That is, does importing the module part and then reading the remaining names as attributes succeed?",
+   "expected": true,
+   "path": "urllib3/util/retry.py",
+   "line": 230,
+   "changes": false,
+   "older": true
+  },
+  {
+   "n": 4,
+   "kind": "exists",
+   "package": "urllib3",
+   "version": "1.26.18",
+   "question": "Does `urllib3.util.retry.Retry.DEFAULT_METHOD_WHITELIST` exist? That is, does importing the module part and then reading the remaining names as attributes succeed?",
+   "expected": true,
+   "path": "urllib3/util/retry.py",
+   "line": 37,
+   "changes": true,
+   "older": true
+  }
+ ],
+ "version-facts-urllib3-2-2-3": [
+  {
+   "n": 1,
+   "kind": "signature",
+   "package": "urllib3",
+   "version": "2.2.3",
+   "question": "Does `Retry.__init__` in `urllib3/util/retry.py` explicitly declare a parameter named `backoff_jitter`? Do not count `**kwargs`.",
+   "expected": true,
+   "path": "urllib3/util/retry.py",
+   "line": 202,
+   "changes": true,
+   "older": false
+  },
+  {
+   "n": 2,
+   "kind": "signature",
+   "package": "urllib3",
+   "version": "2.2.3",
+   "question": "Does `Retry.__init__` in `urllib3/util/retry.py` explicitly declare a parameter named `method_whitelist`? Do not count `**kwargs`.",
+   "expected": false,
+   "path": "urllib3/util/retry.py",
+   "line": 202,
+   "changes": true,
+   "older": false
+  },
+  {
+   "n": 3,
+   "kind": "exists",
+   "package": "urllib3",
+   "version": "2.2.3",
+   "question": "Does `urllib3.util.retry.Retry.DEFAULT_ALLOWED_METHODS` exist? That is, does importing the module part and then reading the remaining names as attributes succeed?",
+   "expected": true,
+   "path": "urllib3/util/retry.py",
+   "line": 184,
+   "changes": false,
+   "older": false
+  },
+  {
+   "n": 4,
+   "kind": "exists",
+   "package": "urllib3",
+   "version": "2.2.3",
+   "question": "Does `urllib3.util.retry.Retry.DEFAULT_METHOD_WHITELIST` exist? That is, does importing the module part and then reading the remaining names as attributes succeed?",
+   "expected": false,
+   "path": null,
+   "line": null,
+   "changes": true,
+   "older": false
+  }
+ ],
+ "version-facts-werkzeug-2-2-3": [
+  {
+   "n": 1,
+   "kind": "signature",
+   "package": "werkzeug",
+   "version": "2.2.3",
+   "question": "Does `Client.set_cookie` in `werkzeug/test.py` explicitly declare a parameter named `origin_only`? Do not count `**kwargs`.",
+   "expected": false,
+   "path": "werkzeug/test.py",
+   "line": 894,
+   "changes": true,
+   "older": true
+  },
+  {
+   "n": 2,
+   "kind": "signature",
+   "package": "werkzeug",
+   "version": "2.2.3",
+   "question": "Does `Client.set_cookie` in `werkzeug/test.py` explicitly declare a parameter named `server_name`? Do not count `**kwargs`.",
+   "expected": true,
+   "path": "werkzeug/test.py",
+   "line": 894,
+   "changes": true,
+   "older": true
+  },
+  {
+   "n": 3,
+   "kind": "exists",
+   "package": "werkzeug",
+   "version": "2.2.3",
+   "question": "Does `werkzeug.urls.url_parse` exist? That is, does importing the module part and then reading the remaining names as attributes succeed?",
+   "expected": true,
+   "path": "werkzeug/urls.py",
+   "line": 457,
+   "changes": true,
+   "older": true
+  },
+  {
+   "n": 4,
+   "kind": "exists",
+   "package": "werkzeug",
+   "version": "2.2.3",
+   "question": "Does `werkzeug.urls.url_quote` exist? That is, does importing the module part and then reading the remaining names as attributes succeed?",
+   "expected": true,
+   "path": "werkzeug/urls.py",
+   "line": 547,
+   "changes": true,
+   "older": true
+  },
+  {
+   "n": 5,
+   "kind": "exists",
+   "package": "werkzeug",
+   "version": "2.2.3",
+   "question": "Does `werkzeug.utils.secure_filename` exist? That is, does importing the module part and then reading the remaining names as attributes succeed?",
+   "expected": true,
+   "path": "werkzeug/utils.py",
+   "line": 197,
+   "changes": false,
+   "older": true
+  }
+ ],
+ "version-facts-werkzeug-3-0-3": [
+  {
+   "n": 1,
+   "kind": "signature",
+   "package": "werkzeug",
+   "version": "3.0.3",
+   "question": "Does `Client.set_cookie` in `werkzeug/test.py` explicitly declare a parameter named `origin_only`? Do not count `**kwargs`.",
+   "expected": true,
+   "path": "werkzeug/test.py",
+   "line": 849,
+   "changes": true,
+   "older": false
+  },
+  {
+   "n": 2,
+   "kind": "signature",
+   "package": "werkzeug",
+   "version": "3.0.3",
+   "question": "Does `Client.set_cookie` in `werkzeug/test.py` explicitly declare a parameter named `server_name`? Do not count `**kwargs`.",
+   "expected": false,
+   "path": "werkzeug/test.py",
+   "line": 849,
+   "changes": true,
+   "older": false
+  },
+  {
+   "n": 3,
+   "kind": "exists",
+   "package": "werkzeug",
+   "version": "3.0.3",
+   "question": "Does `werkzeug.urls.url_parse` exist? That is, does importing the module part and then reading the remaining names as attributes succeed?",
+   "expected": false,
+   "path": null,
+   "line": null,
+   "changes": true,
+   "older": false
+  },
+  {
+   "n": 4,
+   "kind": "exists",
+   "package": "werkzeug",
+   "version": "3.0.3",
+   "question": "Does `werkzeug.urls.url_quote` exist? That is, does importing the module part and then reading the remaining names as attributes succeed?",
+   "expected": false,
+   "path": null,
+   "line": null,
+   "changes": true,
+   "older": false
+  },
+  {
+   "n": 5,
+   "kind": "exists",
+   "package": "werkzeug",
+   "version": "3.0.3",
+   "question": "Does `werkzeug.utils.secure_filename` exist? That is, does importing the module part and then reading the remaining names as attributes succeed?",
+   "expected": true,
+   "path": "werkzeug/utils.py",
+   "line": 195,
+   "changes": false,
+   "older": false
+  }
+ ]
+}

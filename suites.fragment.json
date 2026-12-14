@@ -1,0 +1,132 @@
+{
+  "workloads": [
+    {
+      "id": "version-facts-click-7-1-2",
+      "path": "eval/agentic/workloads/version-facts-click-7-1-2.md",
+      "safety": "stable",
+      "suites": [
+        "version-facts"
+      ]
+    },
+    {
+      "id": "version-facts-click-8-1-7",
+      "path": "eval/agentic/workloads/version-facts-click-8-1-7.md",
+      "safety": "stable",
+      "suites": [
+        "version-facts"
+      ]
+    },
+    {
+      "id": "version-facts-fastapi-0-115-0",
+      "path": "eval/agentic/workloads/version-facts-fastapi-0-115-0.md",
+      "safety": "stable",
+      "suites": [
+        "version-facts"
+      ]
+    },
+    {
+      "id": "version-facts-fastapi-0-95-2",
+      "path": "eval/agentic/workloads/version-facts-fastapi-0-95-2.md",
+      "safety": "stable",
+      "suites": [
+        "version-facts"
+      ]
+    },
+    {
+      "id": "version-facts-flask-2-1-3",
+      "path": "eval/agentic/workloads/version-facts-flask-2-1-3.md",
+      "safety": "stable",
+      "suites": [
+        "version-facts"
+      ]
+    },
+    {
+      "id": "version-facts-flask-3-0-3",
+      "path": "eval/agentic/workloads/version-facts-flask-3-0-3.md",
+      "safety": "stable",
+      "suites": [
+        "version-facts"
+      ]
+    },
+    {
+      "id": "version-facts-httpx-0-27-2",
+      "path": "eval/agentic/workloads/version-facts-httpx-0-27-2.md",
+      "safety": "stable",
+      "suites": [
+        "version-facts"
+      ]
+    },
+    {
+      "id": "version-facts-httpx-0-28-1",
+      "path": "eval/agentic/workloads/version-facts-httpx-0-28-1.md",
+      "safety": "stable",
+      "suites": [
+        "version-facts"
+      ]
+    },
+    {
+      "id": "version-facts-pydantic-1-10-13",
+      "path": "eval/agentic/workloads/version-facts-pydantic-1-10-13.md",
+      "safety": "stable",
+      "suites": [
+        "version-facts"
+      ]
+    },
+    {
+      "id": "version-facts-pydantic-2-10-6",
+      "path": "eval/agentic/workloads/version-facts-pydantic-2-10-6.md",
+      "safety": "stable",
+      "suites": [
+        "version-facts"
+      ]
+    },
+    {
+      "id": "version-facts-starlette-0-26-1",
+      "path": "eval/agentic/workloads/version-facts-starlette-0-26-1.md",
+      "safety": "stable",
+      "suites": [
+        "version-facts"
+      ]
+    },
+    {
+      "id": "version-facts-starlette-0-38-6",
+      "path": "eval/agentic/workloads/version-facts-starlette-0-38-6.md",
+      "safety": "stable",
+      "suites": [
+        "version-facts"
+      ]
+    },
+    {
+      "id": "version-facts-urllib3-1-26-18",
+      "path": "eval/agentic/workloads/version-facts-urllib3-1-26-18.md",
+      "safety": "stable",
+      "suites": [
+        "version-facts"
+      ]
+    },
+    {
+      "id": "version-facts-urllib3-2-2-3",
+      "path": "eval/agentic/workloads/version-facts-urllib3-2-2-3.md",
+      "safety": "stable",
+      "suites": [
+        "version-facts"
+      ]
+    },
+    {
+      "id": "version-facts-werkzeug-2-2-3",
+      "path": "eval/agentic/workloads/version-facts-werkzeug-2-2-3.md",
+      "safety": "stable",
+      "suites": [
+        "version-facts"
+      ]
+    },
+    {
+      "id": "version-facts-werkzeug-3-0-3",
+      "path": "eval/agentic/workloads/version-facts-werkzeug-3-0-3.md",
+      "safety": "stable",
+      "suites": [
+        "version-facts"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2513 @@
+{
+  "definitions": 8756,
+  "rows": [
+    {
+      "mode": "newer",
+      "question": "In httpx 0.27.2, does Client.__init__ explicitly declare the keyword proxies? Ignore **kwargs.",
+      "expected": true,
+      "runtime": {
+        "declared": true,
+        "binds": true
+      },
+      "answer": false,
+      "exact": false,
+      "cited": false,
+      "runtime_match": false,
+      "lookup_us": 204.99,
+      "evidence": {
+        "version": "0.28.1",
+        "path": "httpx/_client.py",
+        "line": 639,
+        "keys": [
+          "self",
+          "auth",
+          "params",
+          "headers",
+          "cookies",
+          "verify",
+          "cert",
+          "trust_env",
+          "http1",
+          "http2",
+          "proxy",
+          "mounts",
+          "timeout",
+          "follow_redirects",
+          "limits",
+          "max_redirects",
+          "event_hooks",
+          "base_url",
+          "transport",
+          "default_encoding"
+        ]
+      },
+      "archive": "https://files.pythonhosted.org/packages/78/82/08f8c936781f67d9e6b9eeb8a0c8b4e406136ea4c3d1f89a5db71d42e0e6/httpx-0.27.2.tar.gz"
+    },
+    {
+      "mode": "newer",
+      "question": "In httpx 0.27.2, does Client.__init__ explicitly declare the keyword app? Ignore **kwargs.",
+      "expected": true,
+      "runtime": {
+        "declared": true,
+        "binds": true
+      },
+      "answer": false,
+      "exact": false,
+      "cited": false,
+      "runtime_match": false,
+      "lookup_us": 39.789,
+      "evidence": {
+        "version": "0.28.1",
+        "path": "httpx/_client.py",
+        "line": 639,
+        "keys": [
+          "self",
+          "auth",
+          "params",
+          "headers",
+          "cookies",
+          "verify",
+          "cert",
+          "trust_env",
+          "http1",
+          "http2",
+          "proxy",
+          "mounts",
+          "timeout",
+          "follow_redirects",
+          "limits",
+          "max_redirects",
+          "event_hooks",
+          "base_url",
+          "transport",
+          "default_encoding"
+        ]
+      },
+      "archive": "https://files.pythonhosted.org/packages/78/82/08f8c936781f67d9e6b9eeb8a0c8b4e406136ea4c3d1f89a5db71d42e0e6/httpx-0.27.2.tar.gz"
+    },
+    {
+      "mode": "newer",
+      "question": "In httpx 0.28.1, does Client.__init__ explicitly declare the keyword proxies? Ignore **kwargs.",
+      "expected": false,
+      "runtime": {
+        "declared": false,
+        "binds": false
+      },
+      "answer": false,
+      "exact": true,
+      "cited": true,
+      "runtime_match": true,
+      "lookup_us": 22.963,
+      "evidence": {
+        "version": "0.28.1",
+        "path": "httpx/_client.py",
+        "line": 639,
+        "keys": [
+          "self",
+          "auth",
+          "params",
+          "headers",
+          "cookies",
+          "verify",
+          "cert",
+          "trust_env",
+          "http1",
+          "http2",
+          "proxy",
+          "mounts",
+          "timeout",
+          "follow_redirects",
+          "limits",
+          "max_redirects",
+          "event_hooks",
+          "base_url",
+          "transport",
+          "default_encoding"
+        ]
+      },
+      "archive": "https://files.pythonhosted.org/packages/b1/df/48c586a5fe32a0f01324ee087459e112ebb7224f646c0b5023f5e79e9956/httpx-0.28.1.tar.gz"
+    },
+    {
+      "mode": "newer",
+      "question": "In httpx 0.28.1, does Client.__init__ explicitly declare the keyword app? Ignore **kwargs.",
+      "expected": false,
+      "runtime": {
+        "declared": false,
+        "binds": false
+      },
+      "answer": false,
+      "exact": true,
+      "cited": true,
+      "runtime_match": true,
+      "lookup_us": 20.825,
+      "evidence": {
+        "version": "0.28.1",
+        "path": "httpx/_client.py",
+        "line": 639,
+        "keys": [
+          "self",
+          "auth",
+          "params",
+          "headers",
+          "cookies",
+          "verify",
+          "cert",
+          "trust_env",
+          "http1",
+          "http2",
+          "proxy",
+          "mounts",
+          "timeout",
+          "follow_redirects",
+          "limits",
+          "max_redirects",
+          "event_hooks",
+          "base_url",
+          "transport",
+          "default_encoding"
+        ]
+      },
+      "archive": "https://files.pythonhosted.org/packages/b1/df/48c586a5fe32a0f01324ee087459e112ebb7224f646c0b5023f5e79e9956/httpx-0.28.1.tar.gz"
+    },
+    {
+      "mode": "newer",
+      "question": "In flask 2.1.3, does send_file explicitly declare the keyword attachment_filename? Ignore **kwargs.",
+      "expected": true,
+      "runtime": {
+        "declared": true,
+        "binds": true
+      },
+      "answer": false,
+      "exact": false,
+      "cited": false,
+      "runtime_match": false,
+      "lookup_us": 20.881,
+      "evidence": {
+        "version": "3.0.3",
+        "path": "flask/helpers.py",
+        "line": 388,
+        "keys": [
+          "path_or_file",
+          "mimetype",
+          "as_attachment",
+          "download_name",
+          "conditional",
+          "etag",
+          "last_modified",
+          "max_age"
+        ]
+      },
+      "archive": "https://files.pythonhosted.org/packages/5b/77/3accd62b8771954e9584beb03f080385b32ddcad30009d2a4fe4068a05d9/Flask-2.1.3.tar.gz"
+    },
+    {
+      "mode": "newer",
+      "question": "In flask 2.1.3, does send_file explicitly declare the keyword cache_timeout? Ignore **kwargs.",
+      "expected": true,
+      "runtime": {
+        "declared": true,
+        "binds": true
+      },
+      "answer": false,
+      "exact": false,
+      "cited": false,
+      "runtime_match": false,
+      "lookup_us": 18.555,
+      "evidence": {
+        "version": "3.0.3",
+        "path": "flask/helpers.py",
+        "line": 388,
+        "keys": [
+          "path_or_file",
+          "mimetype",
+          "as_attachment",
+          "download_name",
+          "conditional",
+          "etag",
+          "last_modified",
+          "max_age"
+        ]
+      },
+      "archive": "https://files.pythonhosted.org/packages/5b/77/3accd62b8771954e9584beb03f080385b32ddcad30009d2a4fe4068a05d9/Flask-2.1.3.tar.gz"
+    },
+    {
+      "mode": "newer",
+      "question": "In flask 3.0.3, does send_file explicitly declare the keyword attachment_filename? Ignore **kwargs.",
+      "expected": false,
+      "runtime": {
+        "declared": false,
+        "binds": false
+      },
+      "answer": false,
+      "exact": true,
+      "cited": true,
+      "runtime_match": true,
+      "lookup_us": 17.312,
+      "evidence": {
+        "version": "3.0.3",
+        "path": "flask/helpers.py",
+        "line": 388,
+        "keys": [
+          "path_or_file",
+          "mimetype",
+          "as_attachment",
+          "download_name",
+          "conditional",
+          "etag",
+          "last_modified",
+          "max_age"
+        ]
+      },
+      "archive": "https://files.pythonhosted.org/packages/41/e1/d104c83026f8d35dfd2c261df7d64738341067526406b40190bc063e829a/flask-3.0.3.tar.gz"
+    },
+    {
+      "mode": "newer",
+      "question": "In flask 3.0.3, does send_file explicitly declare the keyword cache_timeout? Ignore **kwargs.",
+      "expected": false,
+      "runtime": {
+        "declared": false,
+        "binds": false
+      },
+      "answer": false,
+      "exact": true,
+      "cited": true,
+      "runtime_match": true,
+      "lookup_us": 22.317,
+      "evidence": {
+        "version": "3.0.3",
+        "path": "flask/helpers.py",
+        "line": 388,
+        "keys": [
+          "path_or_file",
+          "mimetype",
+          "as_attachment",
+          "download_name",
+          "conditional",
+          "etag",
+          "last_modified",
+          "max_age"
+        ]
+      },
+      "archive": "https://files.pythonhosted.org/packages/41/e1/d104c83026f8d35dfd2c261df7d64738341067526406b40190bc063e829a/flask-3.0.3.tar.gz"
+    },
+    {
+      "mode": "newer",
+      "question": "In werkzeug 2.2.3, does Client.set_cookie explicitly declare the keyword server_name? Ignore **kwargs.",
+      "expected": true,
+      "runtime": {
+        "declared": true,
+        "binds": true
+      },
+      "answer": false,
+      "exact": false,
+      "cited": false,
+      "runtime_match": false,
+      "lookup_us": 27.513,
+      "evidence": {
+        "version": "3.0.3",
+        "path": "werkzeug/test.py",
+        "line": 849,
+        "keys": [
+          "self",
+          "key",
+          "value",
+          "domain",
+          "origin_only",
+          "path"
+        ]
+      },
+      "archive": "https://files.pythonhosted.org/packages/02/3c/baaebf3235c87d61d6593467056d5a8fba7c75ac838b8d100a5e64eba7a0/Werkzeug-2.2.3.tar.gz"
+    },
+    {
+      "mode": "newer",
+      "question": "In werkzeug 2.2.3, does Client.set_cookie explicitly declare the keyword origin_only? Ignore **kwargs.",
+      "expected": false,
+      "runtime": {
+        "declared": false,
+        "binds": false
+      },
+      "answer": true,
+      "exact": false,
+      "cited": false,
+      "runtime_match": false,
+      "lookup_us": 19.805,
+      "evidence": {
+        "version": "3.0.3",
+        "path": "werkzeug/test.py",
+        "line": 849,
+        "keys": [
+          "self",
+          "key",
+          "value",
+          "domain",
+          "origin_only",
+          "path"
+        ]
+      },
+      "archive": "https://files.pythonhosted.org/packages/02/3c/baaebf3235c87d61d6593467056d5a8fba7c75ac838b8d100a5e64eba7a0/Werkzeug-2.2.3.tar.gz"
+    },
+    {
+      "mode": "newer",
+      "question": "In werkzeug 3.0.3, does Client.set_cookie explicitly declare the keyword server_name? Ignore **kwargs.",
+      "expected": false,
+      "runtime": {
+        "declared": false,
+        "binds": true
+      },
+      "answer": false,
+      "exact": true,
+      "cited": true,
+      "runtime_match": true,
+      "lookup_us": 21.83,
+      "evidence": {
+        "version": "3.0.3",
+        "path": "werkzeug/test.py",
+        "line": 849,
+        "keys": [
+          "self",
+          "key",
+          "value",
+          "domain",
+          "origin_only",
+          "path"
+        ]
+      },
+      "archive": "https://files.pythonhosted.org/packages/02/51/2e0fc149e7a810d300422ab543f87f2bcf64d985eb6f1228c4efd6e4f8d4/werkzeug-3.0.3.tar.gz"
+    },
+    {
+      "mode": "newer",
+      "question": "In werkzeug 3.0.3, does Client.set_cookie explicitly declare the keyword origin_only? Ignore **kwargs.",
+      "expected": true,
+      "runtime": {
+        "declared": true,
+        "binds": true
+      },
+      "answer": true,
+      "exact": true,
+      "cited": true,
+      "runtime_match": true,
+      "lookup_us": 18.74,
+      "evidence": {
+        "version": "3.0.3",
+        "path": "werkzeug/test.py",
+        "line": 849,
+        "keys": [
+          "self",
+          "key",
+          "value",
+          "domain",
+          "origin_only",
+          "path"
+        ]
+      },
+      "archive": "https://files.pythonhosted.org/packages/02/51/2e0fc149e7a810d300422ab543f87f2bcf64d985eb6f1228c4efd6e4f8d4/werkzeug-3.0.3.tar.gz"
+    },
+    {
+      "mode": "newer",
+      "question": "In starlette 0.26.1, does TestClient.__init__ explicitly declare the keyword follow_redirects? Ignore **kwargs.",
+      "expected": false,
+      "runtime": {
+        "declared": false,
+        "binds": false
+      },
+      "answer": true,
+      "exact": false,
+      "cited": false,
+      "runtime_match": false,
+      "lookup_us": 30.983,
+      "evidence": {
+        "version": "0.38.6",
+        "path": "starlette/testclient.py",
+        "line": 406,
+        "keys": [
+          "self",
+          "app",
+          "base_url",
+          "raise_server_exceptions",
+          "root_path",
+          "backend",
+          "backend_options",
+          "cookies",
+          "headers",
+          "follow_redirects"
+        ]
+      },
+      "archive": "https://files.pythonhosted.org/packages/52/55/98746af96f57a0ff4f108c5ac84c130af3c4e291272acf446afc67d5d5d8/starlette-0.26.1.tar.gz"
+    },
+    {
+      "mode": "newer",
+      "question": "In starlette 0.26.1, does TestClient.__init__ explicitly declare the keyword raise_server_exceptions? Ignore **kwargs.",
+      "expected": true,
+      "runtime": {
+        "declared": true,
+        "binds": true
+      },
+      "answer": true,
+      "exact": false,
+      "cited": false,
+      "runtime_match": true,
+      "lookup_us": 24.43,
+      "evidence": {
+        "version": "0.38.6",
+        "path": "starlette/testclient.py",
+        "line": 406,
+        "keys": [
+          "self",
+          "app",
+          "base_url",
+          "raise_server_exceptions",
+          "root_path",
+          "backend",
+          "backend_options",
+          "cookies",
+          "headers",
+          "follow_redirects"
+        ]
+      },
+      "archive": "https://files.pythonhosted.org/packages/52/55/98746af96f57a0ff4f108c5ac84c130af3c4e291272acf446afc67d5d5d8/starlette-0.26.1.tar.gz"
+    },
+    {
+      "mode": "newer",
+      "question": "In starlette 0.38.6, does TestClient.__init__ explicitly declare the keyword follow_redirects? Ignore **kwargs.",
+      "expected": true,
+      "runtime": {
+        "declared": true,
+        "binds": true
+      },
+      "answer": true,
+      "exact": true,
+      "cited": true,
+      "runtime_match": true,
+      "lookup_us": 18.322,
+      "evidence": {
+        "version": "0.38.6",
+        "path": "starlette/testclient.py",
+        "line": 406,
+        "keys": [
+          "self",
+          "app",
+          "base_url",
+          "raise_server_exceptions",
+          "root_path",
+          "backend",
+          "backend_options",
+          "cookies",
+          "headers",
+          "follow_redirects"
+        ]
+      },
+      "archive": "https://files.pythonhosted.org/packages/42/b4/e25c3b688ef703d85e55017c6edd0cbf38e5770ab748234363d54ff0251a/starlette-0.38.6.tar.gz"
+    },
+    {
+      "mode": "newer",
+      "question": "In starlette 0.38.6, does TestClient.__init__ explicitly declare the keyword raise_server_exceptions? Ignore **kwargs.",
+      "expected": true,
+      "runtime": {
+        "declared": true,
+        "binds": true
+      },
+      "answer": true,
+      "exact": true,
+      "cited": true,
+      "runtime_match": true,
+      "lookup_us": 18.454,
+      "evidence": {
+        "version": "0.38.6",
+        "path": "starlette/testclient.py",
+        "line": 406,
+        "keys": [
+          "self",
+          "app",
+          "base_url",
+          "raise_server_exceptions",
+          "root_path",
+          "backend",
+          "backend_options",
+          "cookies",
+          "headers",
+          "follow_redirects"
+        ]
+      },
+      "archive": "https://files.pythonhosted.org/packages/42/b4/e25c3b688ef703d85e55017c6edd0cbf38e5770ab748234363d54ff0251a/starlette-0.38.6.tar.gz"
+    },
+    {
+      "mode": "newer",
+      "question": "In fastapi 0.95.2, does Query.__init__ explicitly declare the keyword pattern? Ignore **kwargs.",
+      "expected": false,
+      "runtime": {
+        "declared": false,
+        "binds": true
+      },
+      "answer": true,
+      "exact": false,
+      "cited": false,
+      "runtime_match": false,
+      "lookup_us": 32.015,
+      "evidence": {
+        "version": "0.115.0",
+        "path": "fastapi/params.py",
+        "line": 224,
+        "keys": [
+          "self",
+          "default",
+          "default_factory",
+          "annotation",
+          "alias",
+          "alias_priority",
+          "validation_alias",
+          "serialization_alias",
+          "title",
+          "description",
+          "gt",
+          "ge",
+          "lt",
+          "le",
+          "min_length",
+          "max_length",
+          "pattern",
+          "regex",
+          "discriminator",
+          "strict",
+          "multiple_of",
+          "allow_inf_nan",
+          "max_digits",
+          "decimal_places",
+          "examples",
+          "example",
+          "openapi_examples",
+          "deprecated",
+          "include_in_schema",
+          "json_schema_extra"
+        ]
+      },
+      "archive": "https://files.pythonhosted.org/packages/75/e1/976b2e281bdfb0b6690b5d3c2d932d309729e49305ef5449be381e0672a3/fastapi-0.95.2.tar.gz"
+    },
+    {
+      "mode": "newer",
+      "question": "In fastapi 0.95.2, does Query.__init__ explicitly declare the keyword strict? Ignore **kwargs.",
+      "expected": false,
+      "runtime": {
+        "declared": false,
+        "binds": true
+      },
+      "answer": true,
+      "exact": false,
+      "cited": false,
+      "runtime_match": false,
+      "lookup_us": 49.836,
+      "evidence": {
+        "version": "0.115.0",
+        "path": "fastapi/params.py",
+        "line": 224,
+        "keys": [
+          "self",
+          "default",
+          "default_factory",
+          "annotation",
+          "alias",
+          "alias_priority",
+          "validation_alias",
+          "serialization_alias",
+          "title",
+          "description",
+          "gt",
+          "ge",
+          "lt",
+          "le",
+          "min_length",
+          "max_length",
+          "pattern",
+          "regex",
+          "discriminator",
+          "strict",
+          "multiple_of",
+          "allow_inf_nan",
+          "max_digits",
+          "decimal_places",
+          "examples",
+          "example",
+          "openapi_examples",
+          "deprecated",
+          "include_in_schema",
+          "json_schema_extra"
+        ]
+      },
+      "archive": "https://files.pythonhosted.org/packages/75/e1/976b2e281bdfb0b6690b5d3c2d932d309729e49305ef5449be381e0672a3/fastapi-0.95.2.tar.gz"
+    },
+    {
+      "mode": "newer",
+      "question": "In fastapi 0.115.0, does Query.__init__ explicitly declare the keyword pattern? Ignore **kwargs.",
+      "expected": true,
+      "runtime": {
+        "declared": true,
+        "binds": true
+      },
+      "answer": true,
+      "exact": true,
+      "cited": true,
+      "runtime_match": true,
+      "lookup_us": 27.412,
+      "evidence": {
+        "version": "0.115.0",
+        "path": "fastapi/params.py",
+        "line": 224,
+        "keys": [
+          "self",
+          "default",
+          "default_factory",
+          "annotation",
+          "alias",
+          "alias_priority",
+          "validation_alias",
+          "serialization_alias",
+          "title",
+          "description",
+          "gt",
+          "ge",
+          "lt",
+          "le",
+          "min_length",
+          "max_length",
+          "pattern",
+          "regex",
+          "discriminator",
+          "strict",
+          "multiple_of",
+          "allow_inf_nan",
+          "max_digits",
+          "decimal_places",
+          "examples",
+          "example",
+          "openapi_examples",
+          "deprecated",
+          "include_in_schema",
+          "json_schema_extra"
+        ]
+      },
+      "archive": "https://files.pythonhosted.org/packages/7b/5e/bf0471f14bf6ebfbee8208148a3396d1a23298531a6cc10776c59f4c0f87/fastapi-0.115.0.tar.gz"
+    },
+    {
+      "mode": "newer",
+      "question": "In fastapi 0.115.0, does Query.__init__ explicitly declare the keyword strict? Ignore **kwargs.",
+      "expected": true,
+      "runtime": {
+        "declared": true,
+        "binds": true
+      },
+      "answer": true,
+      "exact": true,
+      "cited": true,
+      "runtime_match": true,
+      "lookup_us": 22.536,
+      "evidence": {
+        "version": "0.115.0",
+        "path": "fastapi/params.py",
+        "line": 224,
+        "keys": [
+          "self",
+          "default",
+          "default_factory",
+          "annotation",
+          "alias",
+          "alias_priority",
+          "validation_alias",
+          "serialization_alias",
+          "title",
+          "description",
+          "gt",
+          "ge",
+          "lt",
+          "le",
+          "min_length",
+          "max_length",
+          "pattern",
+          "regex",
+          "discriminator",
+          "strict",
+          "multiple_of",
+          "allow_inf_nan",
+          "max_digits",
+          "decimal_places",
+          "examples",
+          "example",
+          "openapi_examples",
+          "deprecated",
+          "include_in_schema",
+          "json_schema_extra"
+        ]
+      },
+      "archive": "https://files.pythonhosted.org/packages/7b/5e/bf0471f14bf6ebfbee8208148a3396d1a23298531a6cc10776c59f4c0f87/fastapi-0.115.0.tar.gz"
+    },
+    {
+      "mode": "newer",
+      "question": "In pydantic 1.10.13, does Field explicitly declare the keyword allow_mutation? Ignore **kwargs.",
+      "expected": true,
+      "runtime": {
+        "declared": true,
+        "binds": true
+      },
+      "answer": false,
+      "exact": false,
+      "cited": false,
+      "runtime_match": false,
+      "lookup_us": 36.413,
+      "evidence": {
+        "version": "2.10.6",
+        "path": "pydantic/fields.py",
+        "line": 900,
+        "keys": [
+          "default",
+          "default_factory",
+          "alias",
+          "alias_priority",
+          "validation_alias",
+          "serialization_alias",
+          "title",
+          "field_title_generator",
+          "description",
+          "examples",
+          "exclude",
+          "discriminator",
+          "deprecated",
+          "json_schema_extra",
+          "frozen",
+          "validate_default",
+          "repr",
+          "init",
+          "init_var",
+          "kw_only",
+          "pattern",
+          "strict",
+          "coerce_numbers_to_str",
+          "gt",
+          "ge",
+          "lt",
+          "le",
+          "multiple_of",
+          "allow_inf_nan",
+          "max_digits",
+          "decimal_places",
+          "min_length",
+          "max_length",
+          "union_mode",
+          "fail_fast"
+        ]
+      },
+      "archive": "https://files.pythonhosted.org/packages/51/cd/721eb771f3f09f60de0807e240c3acf44c38828d0ced869fe8df7e79801b/pydantic-1.10.13.tar.gz"
+    },
+    {
+      "mode": "newer",
+      "question": "In pydantic 1.10.13, does Field explicitly declare the keyword frozen? Ignore **kwargs.",
+      "expected": false,
+      "runtime": {
+        "declared": false,
+        "binds": true
+      },
+      "answer": true,
+      "exact": false,
+      "cited": false,
+      "runtime_match": false,
+      "lookup_us": 27.086,
+      "evidence": {
+        "version": "2.10.6",
+        "path": "pydantic/fields.py",
+        "line": 900,
+        "keys": [
+          "default",
+          "default_factory",
+          "alias",
+          "alias_priority",
+          "validation_alias",
+          "serialization_alias",
+          "title",
+          "field_title_generator",
+          "description",
+          "examples",
+          "exclude",
+          "discriminator",
+          "deprecated",
+          "json_schema_extra",
+          "frozen",
+          "validate_default",
+          "repr",
+          "init",
+          "init_var",
+          "kw_only",
+          "pattern",
+          "strict",
+          "coerce_numbers_to_str",
+          "gt",
+          "ge",
+          "lt",
+          "le",
+          "multiple_of",
+          "allow_inf_nan",
+          "max_digits",
+          "decimal_places",
+          "min_length",
+          "max_length",
+          "union_mode",
+          "fail_fast"
+        ]
+      },
+      "archive": "https://files.pythonhosted.org/packages/51/cd/721eb771f3f09f60de0807e240c3acf44c38828d0ced869fe8df7e79801b/pydantic-1.10.13.tar.gz"
+    },
+    {
+      "mode": "newer",
+      "question": "In pydantic 2.10.6, does Field explicitly declare the keyword allow_mutation? Ignore **kwargs.",
+      "expected": false,
+      "runtime": {
+        "declared": false,
+        "binds": true
+      },
+      "answer": false,
+      "exact": true,
+      "cited": true,
+      "runtime_match": true,
+      "lookup_us": 28.957,
+      "evidence": {
+        "version": "2.10.6",
+        "path": "pydantic/fields.py",
+        "line": 900,
+        "keys": [
+          "default",
+          "default_factory",
+          "alias",
+          "alias_priority",
+          "validation_alias",
+          "serialization_alias",
+          "title",
+          "field_title_generator",
+          "description",
+          "examples",
+          "exclude",
+          "discriminator",
+          "deprecated",
+          "json_schema_extra",
+          "frozen",
+          "validate_default",
+          "repr",
+          "init",
+          "init_var",
+          "kw_only",
+          "pattern",
+          "strict",
+          "coerce_numbers_to_str",
+          "gt",
+          "ge",
+          "lt",
+          "le",
+          "multiple_of",
+          "allow_inf_nan",
+          "max_digits",
+          "decimal_places",
+          "min_length",
+          "max_length",
+          "union_mode",
+          "fail_fast"
+        ]
+      },
+      "archive": "https://files.pythonhosted.org/packages/b7/ae/d5220c5c52b158b1de7ca89fc5edb72f304a70a4c540c84c8844bf4008de/pydantic-2.10.6.tar.gz"
+    },
+    {
+      "mode": "newer",
+      "question": "In pydantic 2.10.6, does Field explicitly declare the keyword frozen? Ignore **kwargs.",
+      "expected": true,
+      "runtime": {
+        "declared": true,
+        "binds": true
+      },
+      "answer": true,
+      "exact": true,
+      "cited": true,
+      "runtime_match": true,
+      "lookup_us": 33.487,
+      "evidence": {
+        "version": "2.10.6",
+        "path": "pydantic/fields.py",
+        "line": 900,
+        "keys": [
+          "default",
+          "default_factory",
+          "alias",
+          "alias_priority",
+          "validation_alias",
+          "serialization_alias",
+          "title",
+          "field_title_generator",
+          "description",
+          "examples",
+          "exclude",
+          "discriminator",
+          "deprecated",
+          "json_schema_extra",
+          "frozen",
+          "validate_default",
+          "repr",
+          "init",
+          "init_var",
+          "kw_only",
+          "pattern",
+          "strict",
+          "coerce_numbers_to_str",
+          "gt",
+          "ge",
+          "lt",
+          "le",
+          "multiple_of",
+          "allow_inf_nan",
+          "max_digits",
+          "decimal_places",
+          "min_length",
+          "max_length",
+          "union_mode",
+          "fail_fast"
+        ]
+      },
+      "archive": "https://files.pythonhosted.org/packages/b7/ae/d5220c5c52b158b1de7ca89fc5edb72f304a70a4c540c84c8844bf4008de/pydantic-2.10.6.tar.gz"
+    },
+    {
+      "mode": "newer",
+      "question": "In click 7.1.2, does Parameter.__init__ explicitly declare the keyword shell_complete? Ignore **kwargs.",
+      "expected": false,
+      "runtime": {
+        "declared": false,
+        "binds": false
+      },
+      "answer": true,
+      "exact": false,
+      "cited": false,
+      "runtime_match": false,
+      "lookup_us": 18.378,
+      "evidence": {
+        "version": "8.1.7",
+        "path": "click/core.py",
+        "line": 2088,
+        "keys": [
+          "self",
+          "param_decls",
+          "type",
+          "required",
+          "default",
+          "callback",
+          "nargs",
+          "multiple",
+          "metavar",
+          "expose_value",
+          "is_eager",
+          "envvar",
+          "shell_complete"
+        ]
+      },
+      "archive": "https://files.pythonhosted.org/packages/27/6f/be940c8b1f1d69daceeb0032fee6c34d7bd70e3e649ccac0951500b4720e/click-7.1.2.tar.gz"
+    },
+    {
+      "mode": "newer",
+      "question": "In click 7.1.2, does Parameter.__init__ explicitly declare the keyword autocompletion? Ignore **kwargs.",
+      "expected": true,
+      "runtime": {
+        "declared": true,
+        "binds": true
+      },
+      "answer": false,
+      "exact": false,
+      "cited": false,
+      "runtime_match": false,
+      "lookup_us": 19.124,
+      "evidence": {
+        "version": "8.1.7",
+        "path": "click/core.py",
+        "line": 2088,
+        "keys": [
+          "self",
+          "param_decls",
+          "type",
+          "required",
+          "default",
+          "callback",
+          "nargs",
+          "multiple",
+          "metavar",
+          "expose_value",
+          "is_eager",
+          "envvar",
+          "shell_complete"
+        ]
+      },
+      "archive": "https://files.pythonhosted.org/packages/27/6f/be940c8b1f1d69daceeb0032fee6c34d7bd70e3e649ccac0951500b4720e/click-7.1.2.tar.gz"
+    },
+    {
+      "mode": "newer",
+      "question": "In click 8.1.7, does Parameter.__init__ explicitly declare the keyword shell_complete? Ignore **kwargs.",
+      "expected": true,
+      "runtime": {
+        "declared": true,
+        "binds": true
+      },
+      "answer": true,
+      "exact": true,
+      "cited": true,
+      "runtime_match": true,
+      "lookup_us": 22.201,
+      "evidence": {
+        "version": "8.1.7",
+        "path": "click/core.py",
+        "line": 2088,
+        "keys": [
+          "self",
+          "param_decls",
+          "type",
+          "required",
+          "default",
+          "callback",
+          "nargs",
+          "multiple",
+          "metavar",
+          "expose_value",
+          "is_eager",
+          "envvar",
+          "shell_complete"
+        ]
+      },
+      "archive": "https://files.pythonhosted.org/packages/96/d3/f04c7bfcf5c1862a2a5b845c6b2b360488cf47af55dfa79c98f6a6bf98b5/click-8.1.7.tar.gz"
+    },
+    {
+      "mode": "newer",
+      "question": "In click 8.1.7, does Parameter.__init__ explicitly declare the keyword autocompletion? Ignore **kwargs.",
+      "expected": false,
+      "runtime": {
+        "declared": false,
+        "binds": false
+      },
+      "answer": false,
+      "exact": true,
+      "cited": true,
+      "runtime_match": true,
+      "lookup_us": 18.283,
+      "evidence": {
+        "version": "8.1.7",
+        "path": "click/core.py",
+        "line": 2088,
+        "keys": [
+          "self",
+          "param_decls",
+          "type",
+          "required",
+          "default",
+          "callback",
+          "nargs",
+          "multiple",
+          "metavar",
+          "expose_value",
+          "is_eager",
+          "envvar",
+          "shell_complete"
+        ]
+      },
+      "archive": "https://files.pythonhosted.org/packages/96/d3/f04c7bfcf5c1862a2a5b845c6b2b360488cf47af55dfa79c98f6a6bf98b5/click-8.1.7.tar.gz"
+    },
+    {
+      "mode": "newer",
+      "question": "In urllib3 1.26.18, does Retry.__init__ explicitly declare the keyword method_whitelist? Ignore **kwargs.",
+      "expected": true,
+      "runtime": {
+        "declared": true,
+        "binds": true
+      },
+      "answer": false,
+      "exact": false,
+      "cited": false,
+      "runtime_match": false,
+      "lookup_us": 28.182,
+      "evidence": {
+        "version": "2.2.3",
+        "path": "urllib3/util/retry.py",
+        "line": 202,
+        "keys": [
+          "self",
+          "total",
+          "connect",
+          "read",
+          "redirect",
+          "status",
+          "other",
+          "allowed_methods",
+          "status_forcelist",
+          "backoff_factor",
+          "backoff_max",
+          "raise_on_redirect",
+          "raise_on_status",
+          "history",
+          "respect_retry_after_header",
+          "remove_headers_on_redirect",
+          "backoff_jitter"
+        ]
+      },
+      "archive": "https://files.pythonhosted.org/packages/0c/39/64487bf07df2ed854cc06078c27c0d0abc59bd27b32232876e403c333a08/urllib3-1.26.18.tar.gz"
+    },
+    {
+      "mode": "newer",
+      "question": "In urllib3 1.26.18, does Retry.__init__ explicitly declare the keyword backoff_jitter? Ignore **kwargs.",
+      "expected": false,
+      "runtime": {
+        "declared": false,
+        "binds": false
+      },
+      "answer": true,
+      "exact": false,
+      "cited": false,
+      "runtime_match": false,
+      "lookup_us": 19.192,
+      "evidence": {
+        "version": "2.2.3",
+        "path": "urllib3/util/retry.py",
+        "line": 202,
+        "keys": [
+          "self",
+          "total",
+          "connect",
+          "read",
+          "redirect",
+          "status",
+          "other",
+          "allowed_methods",
+          "status_forcelist",
+          "backoff_factor",
+          "backoff_max",
+          "raise_on_redirect",
+          "raise_on_status",
+          "history",
+          "respect_retry_after_header",
+          "remove_headers_on_redirect",
+          "backoff_jitter"
+        ]
+      },
+      "archive": "https://files.pythonhosted.org/packages/0c/39/64487bf07df2ed854cc06078c27c0d0abc59bd27b32232876e403c333a08/urllib3-1.26.18.tar.gz"
+    },
+    {
+      "mode": "newer",
+      "question": "In urllib3 2.2.3, does Retry.__init__ explicitly declare the keyword method_whitelist? Ignore **kwargs.",
+      "expected": false,
+      "runtime": {
+        "declared": false,
+        "binds": false
+      },
+      "answer": false,
+      "exact": true,
+      "cited": true,
+      "runtime_match": true,
+      "lookup_us": 68.888,
+      "evidence": {
+        "version": "2.2.3",
+        "path": "urllib3/util/retry.py",
+        "line": 202,
+        "keys": [
+          "self",
+          "total",
+          "connect",
+          "read",
+          "redirect",
+          "status",
+          "other",
+          "allowed_methods",
+          "status_forcelist",
+          "backoff_factor",
+          "backoff_max",
+          "raise_on_redirect",
+          "raise_on_status",
+          "history",
+          "respect_retry_after_header",
+          "remove_headers_on_redirect",
+          "backoff_jitter"
+        ]
+      },
+      "archive": "https://files.pythonhosted.org/packages/ed/63/22ba4ebfe7430b76388e7cd448d5478814d3032121827c12a2cc287e2260/urllib3-2.2.3.tar.gz"
+    },
+    {
+      "mode": "newer",
+      "question": "In urllib3 2.2.3, does Retry.__init__ explicitly declare the keyword backoff_jitter? Ignore **kwargs.",
+      "expected": true,
+      "runtime": {
+        "declared": true,
+        "binds": true
+      },
+      "answer": true,
+      "exact": true,
+      "cited": true,
+      "runtime_match": true,
+      "lookup_us": 27.297,
+      "evidence": {
+        "version": "2.2.3",
+        "path": "urllib3/util/retry.py",
+        "line": 202,
+        "keys": [
+          "self",
+          "total",
+          "connect",
+          "read",
+          "redirect",
+          "status",
+          "other",
+          "allowed_methods",
+          "status_forcelist",
+          "backoff_factor",
+          "backoff_max",
+          "raise_on_redirect",
+          "raise_on_status",
+          "history",
+          "respect_retry_after_header",
+          "remove_headers_on_redirect",
+          "backoff_jitter"
+        ]
+      },
+      "archive": "https://files.pythonhosted.org/packages/ed/63/22ba4ebfe7430b76388e7cd448d5478814d3032121827c12a2cc287e2260/urllib3-2.2.3.tar.gz"
+    },
+    {
+      "mode": "versioned",
+      "question": "In httpx 0.27.2, does Client.__init__ explicitly declare the keyword proxies? Ignore **kwargs.",
+      "expected": true,
+      "runtime": {
+        "declared": true,
+        "binds": true
+      },
+      "answer": true,
+      "exact": true,
+      "cited": true,
+      "runtime_match": true,
+      "lookup_us": 29.183,
+      "evidence": {
+        "version": "0.27.2",
+        "path": "httpx/_client.py",
+        "line": 628,
+        "keys": [
+          "self",
+          "auth",
+          "params",
+          "headers",
+          "cookies",
+          "verify",
+          "cert",
+          "http1",
+          "http2",
+          "proxy",
+          "proxies",
+          "mounts",
+          "timeout",
+          "follow_redirects",
+          "limits",
+          "max_redirects",
+          "event_hooks",
+          "base_url",
+          "transport",
+          "app",
+          "trust_env",
+          "default_encoding"
+        ]
+      },
+      "archive": "https://files.pythonhosted.org/packages/78/82/08f8c936781f67d9e6b9eeb8a0c8b4e406136ea4c3d1f89a5db71d42e0e6/httpx-0.27.2.tar.gz"
+    },
+    {
+      "mode": "versioned",
+      "question": "In httpx 0.27.2, does Client.__init__ explicitly declare the keyword app? Ignore **kwargs.",
+      "expected": true,
+      "runtime": {
+        "declared": true,
+        "binds": true
+      },
+      "answer": true,
+      "exact": true,
+      "cited": true,
+      "runtime_match": true,
+      "lookup_us": 19.47,
+      "evidence": {
+        "version": "0.27.2",
+        "path": "httpx/_client.py",
+        "line": 628,
+        "keys": [
+          "self",
+          "auth",
+          "params",
+          "headers",
+          "cookies",
+          "verify",
+          "cert",
+          "http1",
+          "http2",
+          "proxy",
+          "proxies",
+          "mounts",
+          "timeout",
+          "follow_redirects",
+          "limits",
+          "max_redirects",
+          "event_hooks",
+          "base_url",
+          "transport",
+          "app",
+          "trust_env",
+          "default_encoding"
+        ]
+      },
+      "archive": "https://files.pythonhosted.org/packages/78/82/08f8c936781f67d9e6b9eeb8a0c8b4e406136ea4c3d1f89a5db71d42e0e6/httpx-0.27.2.tar.gz"
+    },
+    {
+      "mode": "versioned",
+      "question": "In httpx 0.28.1, does Client.__init__ explicitly declare the keyword proxies? Ignore **kwargs.",
+      "expected": false,
+      "runtime": {
+        "declared": false,
+        "binds": false
+      },
+      "answer": false,
+      "exact": true,
+      "cited": true,
+      "runtime_match": true,
+      "lookup_us": 28.577,
+      "evidence": {
+        "version": "0.28.1",
+        "path": "httpx/_client.py",
+        "line": 639,
+        "keys": [
+          "self",
+          "auth",
+          "params",
+          "headers",
+          "cookies",
+          "verify",
+          "cert",
+          "trust_env",
+          "http1",
+          "http2",
+          "proxy",
+          "mounts",
+          "timeout",
+          "follow_redirects",
+          "limits",
+          "max_redirects",
+          "event_hooks",
+          "base_url",
+          "transport",
+          "default_encoding"
+        ]
+      },
+      "archive": "https://files.pythonhosted.org/packages/b1/df/48c586a5fe32a0f01324ee087459e112ebb7224f646c0b5023f5e79e9956/httpx-0.28.1.tar.gz"
+    },
+    {
+      "mode": "versioned",
+      "question": "In httpx 0.28.1, does Client.__init__ explicitly declare the keyword app? Ignore **kwargs.",
+      "expected": false,
+      "runtime": {
+        "declared": false,
+        "binds": false
+      },
+      "answer": false,
+      "exact": true,
+      "cited": true,
+      "runtime_match": true,
+      "lookup_us": 23.541,
+      "evidence": {
+        "version": "0.28.1",
+        "path": "httpx/_client.py",
+        "line": 639,
+        "keys": [
+          "self",
+          "auth",
+          "params",
+          "headers",
+          "cookies",
+          "verify",
+          "cert",
+          "trust_env",
+          "http1",
+          "http2",
+          "proxy",
+          "mounts",
+          "timeout",
+          "follow_redirects",
+          "limits",
+          "max_redirects",
+          "event_hooks",
+          "base_url",
+          "transport",
+          "default_encoding"
+        ]
+      },
+      "archive": "https://files.pythonhosted.org/packages/b1/df/48c586a5fe32a0f01324ee087459e112ebb7224f646c0b5023f5e79e9956/httpx-0.28.1.tar.gz"
+    },
+    {
+      "mode": "versioned",
+      "question": "In flask 2.1.3, does send_file explicitly declare the keyword attachment_filename? Ignore **kwargs.",
+      "expected": true,
+      "runtime": {
+        "declared": true,
+        "binds": true
+      },
+      "answer": true,
+      "exact": true,
+      "cited": true,
+      "runtime_match": true,
+      "lookup_us": 21.536,
+      "evidence": {
+        "version": "2.1.3",
+        "path": "flask/helpers.py",
+        "line": 494,
+        "keys": [
+          "path_or_file",
+          "mimetype",
+          "as_attachment",
+          "download_name",
+          "attachment_filename",
+          "conditional",
+          "etag",
+          "add_etags",
+          "last_modified",
+          "max_age",
+          "cache_timeout"
+        ]
+      },
+      "archive": "https://files.pythonhosted.org/packages/5b/77/3accd62b8771954e9584beb03f080385b32ddcad30009d2a4fe4068a05d9/Flask-2.1.3.tar.gz"
+    },
+    {
+      "mode": "versioned",
+      "question": "In flask 2.1.3, does send_file explicitly declare the keyword cache_timeout? Ignore **kwargs.",
+      "expected": true,
+      "runtime": {
+        "declared": true,
+        "binds": true
+      },
+      "answer": true,
+      "exact": true,
+      "cited": true,
+      "runtime_match": true,
+      "lookup_us": 16.854,
+      "evidence": {
+        "version": "2.1.3",
+        "path": "flask/helpers.py",
+        "line": 494,
+        "keys": [
+          "path_or_file",
+          "mimetype",
+          "as_attachment",
+          "download_name",
+          "attachment_filename",
+          "conditional",
+          "etag",
+          "add_etags",
+          "last_modified",
+          "max_age",
+          "cache_timeout"
+        ]
+      },
+      "archive": "https://files.pythonhosted.org/packages/5b/77/3accd62b8771954e9584beb03f080385b32ddcad30009d2a4fe4068a05d9/Flask-2.1.3.tar.gz"
+    },
+    {
+      "mode": "versioned",
+      "question": "In flask 3.0.3, does send_file explicitly declare the keyword attachment_filename? Ignore **kwargs.",
+      "expected": false,
+      "runtime": {
+        "declared": false,
+        "binds": false
+      },
+      "answer": false,
+      "exact": true,
+      "cited": true,
+      "runtime_match": true,
+      "lookup_us": 18.526,
+      "evidence": {
+        "version": "3.0.3",
+        "path": "flask/helpers.py",
+        "line": 388,
+        "keys": [
+          "path_or_file",
+          "mimetype",
+          "as_attachment",
+          "download_name",
+          "conditional",
+          "etag",
+          "last_modified",
+          "max_age"
+        ]
+      },
+      "archive": "https://files.pythonhosted.org/packages/41/e1/d104c83026f8d35dfd2c261df7d64738341067526406b40190bc063e829a/flask-3.0.3.tar.gz"
+    },
+    {
+      "mode": "versioned",
+      "question": "In flask 3.0.3, does send_file explicitly declare the keyword cache_timeout? Ignore **kwargs.",
+      "expected": false,
+      "runtime": {
+        "declared": false,
+        "binds": false
+      },
+      "answer": false,
+      "exact": true,
+      "cited": true,
+      "runtime_match": true,
+      "lookup_us": 17.116,
+      "evidence": {
+        "version": "3.0.3",
+        "path": "flask/helpers.py",
+        "line": 388,
+        "keys": [
+          "path_or_file",
+          "mimetype",
+          "as_attachment",
+          "download_name",
+          "conditional",
+          "etag",
+          "last_modified",
+          "max_age"
+        ]
+      },
+      "archive": "https://files.pythonhosted.org/packages/41/e1/d104c83026f8d35dfd2c261df7d64738341067526406b40190bc063e829a/flask-3.0.3.tar.gz"
+    },
+    {
+      "mode": "versioned",
+      "question": "In werkzeug 2.2.3, does Client.set_cookie explicitly declare the keyword server_name? Ignore **kwargs.",
+      "expected": true,
+      "runtime": {
+        "declared": true,
+        "binds": true
+      },
+      "answer": true,
+      "exact": true,
+      "cited": true,
+      "runtime_match": true,
+      "lookup_us": 19.022,
+      "evidence": {
+        "version": "2.2.3",
+        "path": "werkzeug/test.py",
+        "line": 894,
+        "keys": [
+          "self",
+          "server_name",
+          "key",
+          "value",
+          "max_age",
+          "expires",
+          "path",
+          "domain",
+          "secure",
+          "httponly",
+          "samesite",
+          "charset"
+        ]
+      },
+      "archive": "https://files.pythonhosted.org/packages/02/3c/baaebf3235c87d61d6593467056d5a8fba7c75ac838b8d100a5e64eba7a0/Werkzeug-2.2.3.tar.gz"
+    },
+    {
+      "mode": "versioned",
+      "question": "In werkzeug 2.2.3, does Client.set_cookie explicitly declare the keyword origin_only? Ignore **kwargs.",
+      "expected": false,
+      "runtime": {
+        "declared": false,
+        "binds": false
+      },
+      "answer": false,
+      "exact": true,
+      "cited": true,
+      "runtime_match": true,
+      "lookup_us": 18.108,
+      "evidence": {
+        "version": "2.2.3",
+        "path": "werkzeug/test.py",
+        "line": 894,
+        "keys": [
+          "self",
+          "server_name",
+          "key",
+          "value",
+          "max_age",
+          "expires",
+          "path",
+          "domain",
+          "secure",
+          "httponly",
+          "samesite",
+          "charset"
+        ]
+      },
+      "archive": "https://files.pythonhosted.org/packages/02/3c/baaebf3235c87d61d6593467056d5a8fba7c75ac838b8d100a5e64eba7a0/Werkzeug-2.2.3.tar.gz"
+    },
+    {
+      "mode": "versioned",
+      "question": "In werkzeug 3.0.3, does Client.set_cookie explicitly declare the keyword server_name? Ignore **kwargs.",
+      "expected": false,
+      "runtime": {
+        "declared": false,
+        "binds": true
+      },
+      "answer": false,
+      "exact": true,
+      "cited": true,
+      "runtime_match": true,
+      "lookup_us": 19.37,
+      "evidence": {
+        "version": "3.0.3",
+        "path": "werkzeug/test.py",
+        "line": 849,
+        "keys": [
+          "self",
+          "key",
+          "value",
+          "domain",
+          "origin_only",
+          "path"
+        ]
+      },
+      "archive": "https://files.pythonhosted.org/packages/02/51/2e0fc149e7a810d300422ab543f87f2bcf64d985eb6f1228c4efd6e4f8d4/werkzeug-3.0.3.tar.gz"
+    },
+    {
+      "mode": "versioned",
+      "question": "In werkzeug 3.0.3, does Client.set_cookie explicitly declare the keyword origin_only? Ignore **kwargs.",
+      "expected": true,
+      "runtime": {
+        "declared": true,
+        "binds": true
+      },
+      "answer": true,
+      "exact": true,
+      "cited": true,
+      "runtime_match": true,
+      "lookup_us": 19.143,
+      "evidence": {
+        "version": "3.0.3",
+        "path": "werkzeug/test.py",
+        "line": 849,
+        "keys": [
+          "self",
+          "key",
+          "value",
+          "domain",
+          "origin_only",
+          "path"
+        ]
+      },
+      "archive": "https://files.pythonhosted.org/packages/02/51/2e0fc149e7a810d300422ab543f87f2bcf64d985eb6f1228c4efd6e4f8d4/werkzeug-3.0.3.tar.gz"
+    },
+    {
+      "mode": "versioned",
+      "question": "In starlette 0.26.1, does TestClient.__init__ explicitly declare the keyword follow_redirects? Ignore **kwargs.",
+      "expected": false,
+      "runtime": {
+        "declared": false,
+        "binds": false
+      },
+      "answer": false,
+      "exact": true,
+      "cited": true,
+      "runtime_match": true,
+      "lookup_us": 21.994,
+      "evidence": {
+        "version": "0.26.1",
+        "path": "starlette/testclient.py",
+        "line": 367,
+        "keys": [
+          "self",
+          "app",
+          "base_url",
+          "raise_server_exceptions",
+          "root_path",
+          "backend",
+          "backend_options",
+          "cookies",
+          "headers"
+        ]
+      },
+      "archive": "https://files.pythonhosted.org/packages/52/55/98746af96f57a0ff4f108c5ac84c130af3c4e291272acf446afc67d5d5d8/starlette-0.26.1.tar.gz"
+    },
+    {
+      "mode": "versioned",
+      "question": "In starlette 0.26.1, does TestClient.__init__ explicitly declare the keyword raise_server_exceptions? Ignore **kwargs.",
+      "expected": true,
+      "runtime": {
+        "declared": true,
+        "binds": true
+      },
+      "answer": true,
+      "exact": true,
+      "cited": true,
+      "runtime_match": true,
+      "lookup_us": 22.744,
+      "evidence": {
+        "version": "0.26.1",
+        "path": "starlette/testclient.py",
+        "line": 367,
+        "keys": [
+          "self",
+          "app",
+          "base_url",
+          "raise_server_exceptions",
+          "root_path",
+          "backend",
+          "backend_options",
+          "cookies",
+          "headers"
+        ]
+      },
+      "archive": "https://files.pythonhosted.org/packages/52/55/98746af96f57a0ff4f108c5ac84c130af3c4e291272acf446afc67d5d5d8/starlette-0.26.1.tar.gz"
+    },
+    {
+      "mode": "versioned",
+      "question": "In starlette 0.38.6, does TestClient.__init__ explicitly declare the keyword follow_redirects? Ignore **kwargs.",
+      "expected": true,
+      "runtime": {
+        "declared": true,
+        "binds": true
+      },
+      "answer": true,
+      "exact": true,
+      "cited": true,
+      "runtime_match": true,
+      "lookup_us": 20.958,
+      "evidence": {
+        "version": "0.38.6",
+        "path": "starlette/testclient.py",
+        "line": 406,
+        "keys": [
+          "self",
+          "app",
+          "base_url",
+          "raise_server_exceptions",
+          "root_path",
+          "backend",
+          "backend_options",
+          "cookies",
+          "headers",
+          "follow_redirects"
+        ]
+      },
+      "archive": "https://files.pythonhosted.org/packages/42/b4/e25c3b688ef703d85e55017c6edd0cbf38e5770ab748234363d54ff0251a/starlette-0.38.6.tar.gz"
+    },
+    {
+      "mode": "versioned",
+      "question": "In starlette 0.38.6, does TestClient.__init__ explicitly declare the keyword raise_server_exceptions? Ignore **kwargs.",
+      "expected": true,
+      "runtime": {
+        "declared": true,
+        "binds": true
+      },
+      "answer": true,
+      "exact": true,
+      "cited": true,
+      "runtime_match": true,
+      "lookup_us": 23.856,
+      "evidence": {
+        "version": "0.38.6",
+        "path": "starlette/testclient.py",
+        "line": 406,
+        "keys": [
+          "self",
+          "app",
+          "base_url",
+          "raise_server_exceptions",
+          "root_path",
+          "backend",
+          "backend_options",
+          "cookies",
+          "headers",
+          "follow_redirects"
+        ]
+      },
+      "archive": "https://files.pythonhosted.org/packages/42/b4/e25c3b688ef703d85e55017c6edd0cbf38e5770ab748234363d54ff0251a/starlette-0.38.6.tar.gz"
+    },
+    {
+      "mode": "versioned",
+      "question": "In fastapi 0.95.2, does Query.__init__ explicitly declare the keyword pattern? Ignore **kwargs.",
+      "expected": false,
+      "runtime": {
+        "declared": false,
+        "binds": true
+      },
+      "answer": false,
+      "exact": true,
+      "cited": true,
+      "runtime_match": true,
+      "lookup_us": 39.154,
+      "evidence": {
+        "version": "0.95.2",
+        "path": "fastapi/params.py",
+        "line": 108,
+        "keys": [
+          "self",
+          "default",
+          "alias",
+          "title",
+          "description",
+          "gt",
+          "ge",
+          "lt",
+          "le",
+          "min_length",
+          "max_length",
+          "regex",
+          "example",
+          "examples",
+          "deprecated",
+          "include_in_schema"
+        ]
+      },
+      "archive": "https://files.pythonhosted.org/packages/75/e1/976b2e281bdfb0b6690b5d3c2d932d309729e49305ef5449be381e0672a3/fastapi-0.95.2.tar.gz"
+    },
+    {
+      "mode": "versioned",
+      "question": "In fastapi 0.95.2, does Query.__init__ explicitly declare the keyword strict? Ignore **kwargs.",
+      "expected": false,
+      "runtime": {
+        "declared": false,
+        "binds": true
+      },
+      "answer": false,
+      "exact": true,
+      "cited": true,
+      "runtime_match": true,
+      "lookup_us": 25.893,
+      "evidence": {
+        "version": "0.95.2",
+        "path": "fastapi/params.py",
+        "line": 108,
+        "keys": [
+          "self",
+          "default",
+          "alias",
+          "title",
+          "description",
+          "gt",
+          "ge",
+          "lt",
+          "le",
+          "min_length",
+          "max_length",
+          "regex",
+          "example",
+          "examples",
+          "deprecated",
+          "include_in_schema"
+        ]
+      },
+      "archive": "https://files.pythonhosted.org/packages/75/e1/976b2e281bdfb0b6690b5d3c2d932d309729e49305ef5449be381e0672a3/fastapi-0.95.2.tar.gz"
+    },
+    {
+      "mode": "versioned",
+      "question": "In fastapi 0.115.0, does Query.__init__ explicitly declare the keyword pattern? Ignore **kwargs.",
+      "expected": true,
+      "runtime": {
+        "declared": true,
+        "binds": true
+      },
+      "answer": true,
+      "exact": true,
+      "cited": true,
+      "runtime_match": true,
+      "lookup_us": 24.313,
+      "evidence": {
+        "version": "0.115.0",
+        "path": "fastapi/params.py",
+        "line": 224,
+        "keys": [
+          "self",
+          "default",
+          "default_factory",
+          "annotation",
+          "alias",
+          "alias_priority",
+          "validation_alias",
+          "serialization_alias",
+          "title",
+          "description",
+          "gt",
+          "ge",
+          "lt",
+          "le",
+          "min_length",
+          "max_length",
+          "pattern",
+          "regex",
+          "discriminator",
+          "strict",
+          "multiple_of",
+          "allow_inf_nan",
+          "max_digits",
+          "decimal_places",
+          "examples",
+          "example",
+          "openapi_examples",
+          "deprecated",
+          "include_in_schema",
+          "json_schema_extra"
+        ]
+      },
+      "archive": "https://files.pythonhosted.org/packages/7b/5e/bf0471f14bf6ebfbee8208148a3396d1a23298531a6cc10776c59f4c0f87/fastapi-0.115.0.tar.gz"
+    },
+    {
+      "mode": "versioned",
+      "question": "In fastapi 0.115.0, does Query.__init__ explicitly declare the keyword strict? Ignore **kwargs.",
+      "expected": true,
+      "runtime": {
+        "declared": true,
+        "binds": true
+      },
+      "answer": true,
+      "exact": true,
+      "cited": true,
+      "runtime_match": true,
+      "lookup_us": 28.907,
+      "evidence": {
+        "version": "0.115.0",
+        "path": "fastapi/params.py",
+        "line": 224,
+        "keys": [
+          "self",
+          "default",
+          "default_factory",
+          "annotation",
+          "alias",
+          "alias_priority",
+          "validation_alias",
+          "serialization_alias",
+          "title",
+          "description",
+          "gt",
+          "ge",
+          "lt",
+          "le",
+          "min_length",
+          "max_length",
+          "pattern",
+          "regex",
+          "discriminator",
+          "strict",
+          "multiple_of",
+          "allow_inf_nan",
+          "max_digits",
+          "decimal_places",
+          "examples",
+          "example",
+          "openapi_examples",
+          "deprecated",
+          "include_in_schema",
+          "json_schema_extra"
+        ]
+      },
+      "archive": "https://files.pythonhosted.org/packages/7b/5e/bf0471f14bf6ebfbee8208148a3396d1a23298531a6cc10776c59f4c0f87/fastapi-0.115.0.tar.gz"
+    },
+    {
+      "mode": "versioned",
+      "question": "In pydantic 1.10.13, does Field explicitly declare the keyword allow_mutation? Ignore **kwargs.",
+      "expected": true,
+      "runtime": {
+        "declared": true,
+        "binds": true
+      },
+      "answer": true,
+      "exact": true,
+      "cited": true,
+      "runtime_match": true,
+      "lookup_us": 22.881,
+      "evidence": {
+        "version": "1.10.13",
+        "path": "pydantic/fields.py",
+        "line": 222,
+        "keys": [
+          "default",
+          "default_factory",
+          "alias",
+          "title",
+          "description",
+          "exclude",
+          "include",
+          "const",
+          "gt",
+          "ge",
+          "lt",
+          "le",
+          "multiple_of",
+          "allow_inf_nan",
+          "max_digits",
+          "decimal_places",
+          "min_items",
+          "max_items",
+          "unique_items",
+          "min_length",
+          "max_length",
+          "allow_mutation",
+          "regex",
+          "discriminator",
+          "repr"
+        ]
+      },
+      "archive": "https://files.pythonhosted.org/packages/51/cd/721eb771f3f09f60de0807e240c3acf44c38828d0ced869fe8df7e79801b/pydantic-1.10.13.tar.gz"
+    },
+    {
+      "mode": "versioned",
+      "question": "In pydantic 1.10.13, does Field explicitly declare the keyword frozen? Ignore **kwargs.",
+      "expected": false,
+      "runtime": {
+        "declared": false,
+        "binds": true
+      },
+      "answer": false,
+      "exact": true,
+      "cited": true,
+      "runtime_match": true,
+      "lookup_us": 22.72,
+      "evidence": {
+        "version": "1.10.13",
+        "path": "pydantic/fields.py",
+        "line": 222,
+        "keys": [
+          "default",
+          "default_factory",
+          "alias",
+          "title",
+          "description",
+          "exclude",
+          "include",
+          "const",
+          "gt",
+          "ge",
+          "lt",
+          "le",
+          "multiple_of",
+          "allow_inf_nan",
+          "max_digits",
+          "decimal_places",
+          "min_items",
+          "max_items",
+          "unique_items",
+          "min_length",
+          "max_length",
+          "allow_mutation",
+          "regex",
+          "discriminator",
+          "repr"
+        ]
+      },
+      "archive": "https://files.pythonhosted.org/packages/51/cd/721eb771f3f09f60de0807e240c3acf44c38828d0ced869fe8df7e79801b/pydantic-1.10.13.tar.gz"
+    },
+    {
+      "mode": "versioned",
+      "question": "In pydantic 2.10.6, does Field explicitly declare the keyword allow_mutation? Ignore **kwargs.",
+      "expected": false,
+      "runtime": {
+        "declared": false,
+        "binds": true
+      },
+      "answer": false,
+      "exact": true,
+      "cited": true,
+      "runtime_match": true,
+      "lookup_us": 31.341,
+      "evidence": {
+        "version": "2.10.6",
+        "path": "pydantic/fields.py",
+        "line": 900,
+        "keys": [
+          "default",
+          "default_factory",
+          "alias",
+          "alias_priority",
+          "validation_alias",
+          "serialization_alias",
+          "title",
+          "field_title_generator",
+          "description",
+          "examples",
+          "exclude",
+          "discriminator",
+          "deprecated",
+          "json_schema_extra",
+          "frozen",
+          "validate_default",
+          "repr",
+          "init",
+          "init_var",
+          "kw_only",
+          "pattern",
+          "strict",
+          "coerce_numbers_to_str",
+          "gt",
+          "ge",
+          "lt",
+          "le",
+          "multiple_of",
+          "allow_inf_nan",
+          "max_digits",
+          "decimal_places",
+          "min_length",
+          "max_length",
+          "union_mode",
+          "fail_fast"
+        ]
+      },
+      "archive": "https://files.pythonhosted.org/packages/b7/ae/d5220c5c52b158b1de7ca89fc5edb72f304a70a4c540c84c8844bf4008de/pydantic-2.10.6.tar.gz"
+    },
+    {
+      "mode": "versioned",
+      "question": "In pydantic 2.10.6, does Field explicitly declare the keyword frozen? Ignore **kwargs.",
+      "expected": true,
+      "runtime": {
+        "declared": true,
+        "binds": true
+      },
+      "answer": true,
+      "exact": true,
+      "cited": true,
+      "runtime_match": true,
+      "lookup_us": 26.358,
+      "evidence": {
+        "version": "2.10.6",
+        "path": "pydantic/fields.py",
+        "line": 900,
+        "keys": [
+          "default",
+          "default_factory",
+          "alias",
+          "alias_priority",
+          "validation_alias",
+          "serialization_alias",
+          "title",
+          "field_title_generator",
+          "description",
+          "examples",
+          "exclude",
+          "discriminator",
+          "deprecated",
+          "json_schema_extra",
+          "frozen",
+          "validate_default",
+          "repr",
+          "init",
+          "init_var",
+          "kw_only",
+          "pattern",
+          "strict",
+          "coerce_numbers_to_str",
+          "gt",
+          "ge",
+          "lt",
+          "le",
+          "multiple_of",
+          "allow_inf_nan",
+          "max_digits",
+          "decimal_places",
+          "min_length",
+          "max_length",
+          "union_mode",
+          "fail_fast"
+        ]
+      },
+      "archive": "https://files.pythonhosted.org/packages/b7/ae/d5220c5c52b158b1de7ca89fc5edb72f304a70a4c540c84c8844bf4008de/pydantic-2.10.6.tar.gz"
+    },
+    {
+      "mode": "versioned",
+      "question": "In click 7.1.2, does Parameter.__init__ explicitly declare the keyword shell_complete? Ignore **kwargs.",
+      "expected": false,
+      "runtime": {
+        "declared": false,
+        "binds": false
+      },
+      "answer": false,
+      "exact": true,
+      "cited": true,
+      "runtime_match": true,
+      "lookup_us": 21.399,
+      "evidence": {
+        "version": "7.1.2",
+        "path": "click/core.py",
+        "line": 1468,
+        "keys": [
+          "self",
+          "param_decls",
+          "type",
+          "required",
+          "default",
+          "callback",
+          "nargs",
+          "metavar",
+          "expose_value",
+          "is_eager",
+          "envvar",
+          "autocompletion"
+        ]
+      },
+      "archive": "https://files.pythonhosted.org/packages/27/6f/be940c8b1f1d69daceeb0032fee6c34d7bd70e3e649ccac0951500b4720e/click-7.1.2.tar.gz"
+    },
+    {
+      "mode": "versioned",
+      "question": "In click 7.1.2, does Parameter.__init__ explicitly declare the keyword autocompletion? Ignore **kwargs.",
+      "expected": true,
+      "runtime": {
+        "declared": true,
+        "binds": true
+      },
+      "answer": true,
+      "exact": true,
+      "cited": true,
+      "runtime_match": true,
+      "lookup_us": 15.951,
+      "evidence": {
+        "version": "7.1.2",
+        "path": "click/core.py",
+        "line": 1468,
+        "keys": [
+          "self",
+          "param_decls",
+          "type",
+          "required",
+          "default",
+          "callback",
+          "nargs",
+          "metavar",
+          "expose_value",
+          "is_eager",
+          "envvar",
+          "autocompletion"
+        ]
+      },
+      "archive": "https://files.pythonhosted.org/packages/27/6f/be940c8b1f1d69daceeb0032fee6c34d7bd70e3e649ccac0951500b4720e/click-7.1.2.tar.gz"
+    },
+    {
+      "mode": "versioned",
+      "question": "In click 8.1.7, does Parameter.__init__ explicitly declare the keyword shell_complete? Ignore **kwargs.",
+      "expected": true,
+      "runtime": {
+        "declared": true,
+        "binds": true
+      },
+      "answer": true,
+      "exact": true,
+      "cited": true,
+      "runtime_match": true,
+      "lookup_us": 23.401,
+      "evidence": {
+        "version": "8.1.7",
+        "path": "click/core.py",
+        "line": 2088,
+        "keys": [
+          "self",
+          "param_decls",
+          "type",
+          "required",
+          "default",
+          "callback",
+          "nargs",
+          "multiple",
+          "metavar",
+          "expose_value",
+          "is_eager",
+          "envvar",
+          "shell_complete"
+        ]
+      },
+      "archive": "https://files.pythonhosted.org/packages/96/d3/f04c7bfcf5c1862a2a5b845c6b2b360488cf47af55dfa79c98f6a6bf98b5/click-8.1.7.tar.gz"
+    },
+    {
+      "mode": "versioned",
+      "question": "In click 8.1.7, does Parameter.__init__ explicitly declare the keyword autocompletion? Ignore **kwargs.",
+      "expected": false,
+      "runtime": {
+        "declared": false,
+        "binds": false
+      },
+      "answer": false,
+      "exact": true,
+      "cited": true,
+      "runtime_match": true,
+      "lookup_us": 19.684,
+      "evidence": {
+        "version": "8.1.7",
+        "path": "click/core.py",
+        "line": 2088,
+        "keys": [
+          "self",
+          "param_decls",
+          "type",
+          "required",
+          "default",
+          "callback",
+          "nargs",
+          "multiple",
+          "metavar",
+          "expose_value",
+          "is_eager",
+          "envvar",
+          "shell_complete"
+        ]
+      },
+      "archive": "https://files.pythonhosted.org/packages/96/d3/f04c7bfcf5c1862a2a5b845c6b2b360488cf47af55dfa79c98f6a6bf98b5/click-8.1.7.tar.gz"
+    },
+    {
+      "mode": "versioned",
+      "question": "In urllib3 1.26.18, does Retry.__init__ explicitly declare the keyword method_whitelist? Ignore **kwargs.",
+      "expected": true,
+      "runtime": {
+        "declared": true,
+        "binds": true
+      },
+      "answer": true,
+      "exact": true,
+      "cited": true,
+      "runtime_match": true,
+      "lookup_us": 28.819,
+      "evidence": {
+        "version": "1.26.18",
+        "path": "urllib3/util/retry.py",
+        "line": 243,
+        "keys": [
+          "self",
+          "total",
+          "connect",
+          "read",
+          "redirect",
+          "status",
+          "other",
+          "allowed_methods",
+          "status_forcelist",
+          "backoff_factor",
+          "raise_on_redirect",
+          "raise_on_status",
+          "history",
+          "respect_retry_after_header",
+          "remove_headers_on_redirect",
+          "method_whitelist"
+        ]
+      },
+      "archive": "https://files.pythonhosted.org/packages/0c/39/64487bf07df2ed854cc06078c27c0d0abc59bd27b32232876e403c333a08/urllib3-1.26.18.tar.gz"
+    },
+    {
+      "mode": "versioned",
+      "question": "In urllib3 1.26.18, does Retry.__init__ explicitly declare the keyword backoff_jitter? Ignore **kwargs.",
+      "expected": false,
+      "runtime": {
+        "declared": false,
+        "binds": false
+      },
+      "answer": false,
+      "exact": true,
+      "cited": true,
+      "runtime_match": true,
+      "lookup_us": 22.455,
+      "evidence": {
+        "version": "1.26.18",
+        "path": "urllib3/util/retry.py",
+        "line": 243,
+        "keys": [
+          "self",
+          "total",
+          "connect",
+          "read",
+          "redirect",
+          "status",
+          "other",
+          "allowed_methods",
+          "status_forcelist",
+          "backoff_factor",
+          "raise_on_redirect",
+          "raise_on_status",
+          "history",
+          "respect_retry_after_header",
+          "remove_headers_on_redirect",
+          "method_whitelist"
+        ]
+      },
+      "archive": "https://files.pythonhosted.org/packages/0c/39/64487bf07df2ed854cc06078c27c0d0abc59bd27b32232876e403c333a08/urllib3-1.26.18.tar.gz"
+    },
+    {
+      "mode": "versioned",
+      "question": "In urllib3 2.2.3, does Retry.__init__ explicitly declare the keyword method_whitelist? Ignore **kwargs.",
+      "expected": false,
+      "runtime": {
+        "declared": false,
+        "binds": false
+      },
+      "answer": false,
+      "exact": true,
+      "cited": true,
+      "runtime_match": true,
+      "lookup_us": 63.215,
+      "evidence": {
+        "version": "2.2.3",
+        "path": "urllib3/util/retry.py",
+        "line": 202,
+        "keys": [
+          "self",
+          "total",
+          "connect",
+          "read",
+          "redirect",
+          "status",
+          "other",
+          "allowed_methods",
+          "status_forcelist",
+          "backoff_factor",
+          "backoff_max",
+          "raise_on_redirect",
+          "raise_on_status",
+          "history",
+          "respect_retry_after_header",
+          "remove_headers_on_redirect",
+          "backoff_jitter"
+        ]
+      },
+      "archive": "https://files.pythonhosted.org/packages/ed/63/22ba4ebfe7430b76388e7cd448d5478814d3032121827c12a2cc287e2260/urllib3-2.2.3.tar.gz"
+    },
+    {
+      "mode": "versioned",
+      "question": "In urllib3 2.2.3, does Retry.__init__ explicitly declare the keyword backoff_jitter? Ignore **kwargs.",
+      "expected": true,
+      "runtime": {
+        "declared": true,
+        "binds": true
+      },
+      "answer": true,
+      "exact": true,
+      "cited": true,
+      "runtime_match": true,
+      "lookup_us": 25.681,
+      "evidence": {
+        "version": "2.2.3",
+        "path": "urllib3/util/retry.py",
+        "line": 202,
+        "keys": [
+          "self",
+          "total",
+          "connect",
+          "read",
+          "redirect",
+          "status",
+          "other",
+          "allowed_methods",
+          "status_forcelist",
+          "backoff_factor",
+          "backoff_max",
+          "raise_on_redirect",
+          "raise_on_status",
+          "history",
+          "respect_retry_after_header",
+          "remove_headers_on_redirect",
+          "backoff_jitter"
+        ]
+      },
+      "archive": "https://files.pythonhosted.org/packages/ed/63/22ba4ebfe7430b76388e7cd448d5478814d3032121827c12a2cc287e2260/urllib3-2.2.3.tar.gz"
+    }
+  ],
+  "summary": [
+    {
+      "mode": "newer",
+      "n": 32,
+      "exact": 16,
+      "citation": 16,
+      "runtime": 17,
+      "runtime_agrees_with_reference": 32,
+      "median_us": 22.7495
+    },
+    {
+      "mode": "versioned",
+      "n": 32,
+      "exact": 32,
+      "citation": 32,
+      "runtime": 32,
+      "runtime_agrees_with_reference": 32,
+      "median_us": 22.732
+    }
+  ]
+}

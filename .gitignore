@@ -1,0 +1,6 @@
+.venv/
+.wheels/
+__pycache__/
+.pytest_cache/
+scores.json
+.ruff_cache/
