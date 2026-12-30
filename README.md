@@ -1,5 +1,11 @@
 # Version facts: an answer-quality suite for the GitHits agentic evals
 
+[![ci](https://github.com/loka0001/githits-version-facts/actions/workflows/ci.yml/badge.svg)](https://github.com/loka0001/githits-version-facts/actions/workflows/ci.yml)
+
+![Reference scores: pinned answers 70/70, newest-release-only 46/70, always-yes 46/70 with no correct citations](docs/screenshot.png)
+
+An independent suite, not affiliated with GitHits.
+
 The GitHits agentic harness records what an agent did: tool calls, metrics,
 `final.json`. Its README is clear that the CI run "does not judge answer
 quality", and the outside study in githits-cli #419 (300 trials) also notes
@@ -149,3 +155,9 @@ when source and runtime agree. Natural next steps are npm packages (the same
 idea, using `npm pack` and the TypeScript compiler API) and a few deliberately
 ambiguous prompts that leave out the version, to see whether the agent asks or
 assumes.
+
+CI runs the scorer tests and checks that the committed reference scores still come out of the committed answer key. It does not rebuild the answer key from PyPI.
+
+## License
+
+[MIT](LICENSE) for this repository. The questions describe third-party packages, which keep their own licenses.
